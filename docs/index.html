@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Causette in beeld</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:5vw;max-width:1510px;background:#0b1c22;color:#fafaff;font:16px/1.5 system-ui}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{margin-bottom:28px}
+#app-download{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 10px;border-radius:12px;background:#a6e9d8;color:#101827;font-weight:650;text-decoration:none}
+#app-download:hover{background:#c2f6e8}
+#app-download:focus-visible{outline:3px solid white;outline-offset:4px}
+@media(max-width:600px){#app-download{width:100%}header{margin-bottom:18px}}
+h1{margin:0;font-size:clamp(28px,4vw,48px);letter-spacing:-.04em}h2{font-size:22px;margin-top:0}
+main,header{display:grid;grid-template-columns: minmax(0,1fr) minmax(260px,28%);gap:32px}
+video{width:100%;aspect-ratio:16/9;background:#080913;display:block;border-radius:16px}
+a{color:#babaff;text-underline-offset:4px}nav{display:flex;flex-direction:column;gap:4px;margin-bottom:32px}
+nav a,button{display:flex;align-items:baseline;gap:14px;padding:12px;border-radius:10px;text-decoration:none;text-align:left;color:inherit}
+nav a[aria-current],a:hover,button:hover{background:#1a3940}span{font-variant-numeric:tabular-nums;color:#a6e9d8}
+button{border:none;background:none;cursor:pointer;width:100%;font:inherit;font-size:15px}
+footer{padding:18px 0;color:#b5b7c8;font-size:14px}footer strong{font-size:18px;color:white}
+@media(max-width:850px){header{display:flex;gap:14px}#app-download{padding-inline:19px}main{grid-template-columns:1fr;gap:8px}body{padding:4vw}}
+</style>
+<header><h1>Causette in beeld</h1><a id="app-download" href="https://github.com/daanvanhasselt/causette-releases/releases/latest" target="_blank" rel="noopener noreferrer">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+Download Causette voor Mac</a></header>
+<main><section><div id="player"></div><footer><strong id="title"></strong>
+<a id="download" download>Video downloaden</a><a id="subtitles" download>Ondertitels</a></footer></section>
+<aside><nav aria-label="Lessen"></nav><h2>In deze les</h2><div id="chapters"></div></aside></main>
+<script>
+const lessons=[{"id": "overzicht", "title": "Causette in één minuut", "chapters": [{"start": 0, "title": "Stel Causette in"}, {"start": 7.88, "title": "Kies je taal en eigen woorden"}, {"start": 13.88, "title": "Dicteer met Option en spatie"}, {"start": 20.84, "title": "Lees terug terwijl je spreekt"}, {"start": 30.04, "title": "Schrijf een bestand uit"}, {"start": 35.6, "title": "Neem een vergadering op"}, {"start": 41.96, "title": "Bewaar je transcript"}], "captions": [{"start": 0.55, "end": 3.3400000000000003, "text": "Met Causette dicteer je\nin je favoriete apps."}, {"start": 3.3499999999999996, "end": 7.9, "text": "Bewaar je OpenAI-API-sleutel en\ngeef toegang voor tekstinvoer."}, {"start": 7.99, "end": 11.500000000000002, "text": "Kies een sneltoets,\neen dicteermodel en je voorkeurstaal."}, {"start": 11.59, "end": 13.9, "text": "Zet bijzondere namen in je woordenlijst."}, {"start": 13.99, "end": 15.9, "text": "Druk op Option en spatie."}, {"start": 16.07, "end": 18.470000000000002, "text": "Het golfje beweegt mee met je stem."}, {"start": 18.470000000000002, "end": 20.87, "text": "Met het live model lees je meteen mee."}, {"start": 20.87, "end": 24.95, "text": "Scrol omhoog om terug te lezen en\nweer omlaag om je stem te volgen."}, {"start": 24.95, "end": 28.150000000000002, "text": "Druk opnieuw op Option en\nspatie om in te voegen."}, {"start": 28.150000000000002, "end": 30.11, "text": "Met Escape annuleer je."}, {"start": 30.11, "end": 33.75, "text": "Via het golfje in de menubalk\nschrijf je ook audiobestanden uit."}, {"start": 33.75, "end": 35.629999999999995, "text": "Je kunt de tekst nog bewerken."}, {"start": 35.629999999999995, "end": 37.15, "text": "Een vergadering opnemen?"}, {"start": 37.15, "end": 38.79, "text": "Vraag eerst toestemming."}, {"start": 38.79, "end": 41.989999999999995, "text": "Causette neemt je microfoon\nen het geluid van je Mac op."}, {"start": 41.989999999999995, "end": 44.9, "text": "Met sprekerherkenning zie\nje wie wanneer sprak."}, {"start": 45.029999999999994, "end": 47.15, "text": "Kopieer of bewaar je tekst."}, {"start": 47.15, "end": 49.98, "text": "Via het menu open je het\nlaatste transcript opnieuw."}]}, {"id": "les-01", "title": "Je eerste dictaat", "chapters": [{"start": 0, "title": "Geef toegang voor tekstinvoer"}, {"start": 8.0, "title": "Zet elke naam op een eigen regel"}, {"start": 14.28, "title": "Zet de cursor in je bericht"}, {"start": 23.0, "title": "Scrol terug in een lang dictaat"}, {"start": 31.8, "title": "Druk nog eens om in te voegen"}], "captions": [{"start": 0.55, "end": 3.7399999999999998, "text": "Bewaar je sleutel voor de API van OpenAI."}, {"start": 3.83, "end": 8.02, "text": "Kies Geef toegang en sta Causette\ntoe bij Toegankelijkheid."}, {"start": 8.15, "end": 10.46, "text": "Kies Nederlands en het live model."}, {"start": 10.63, "end": 14.3, "text": "Voeg Studio Marijn toe om de\nherkenning van die naam te verbeteren."}, {"start": 14.39, "end": 15.780000000000001, "text": "Klik in je bericht."}, {"start": 15.91, "end": 19.98, "text": "Druk op Option en spatie en sta\nhet gebruik van je microfoon toe."}, {"start": 20.310000000000002, "end": 23.06, "text": "Het streepje links\nbeweegt zodra je praat."}, {"start": 23.11, "end": 25.5, "text": "Het venster groeit mee tot tien regels."}, {"start": 25.75, "end": 28.27, "text": "Scrol omhoog om het begin terug te lezen."}, {"start": 28.27, "end": 31.830000000000002, "text": "Zodra je weer onderaan bent,\nvolgt de tekst je stem vanzelf."}, {"start": 31.830000000000002, "end": 35.23, "text": "Druk weer op Option en spatie\nom de tekst in te voegen."}, {"start": 35.23, "end": 37.349999999999994, "text": "Houd je cursor op dezelfde plek."}, {"start": 37.349999999999994, "end": 39.98, "text": "Met Escape of het kruisje annuleer je."}]}, {"id": "les-02", "title": "Een audiobestand uitschrijven", "chapters": [{"start": 0, "title": "Open het golfje in de menubalk"}, {"start": 6.64, "title": "Open je opname"}, {"start": 15.24, "title": "Bewaar de tekst"}], "captions": [{"start": 0.55, "end": 1.9, "text": "Kies je voorkeurstaal."}, {"start": 1.99, "end": 6.66, "text": "Klik in de menubalk op het golfje\nen kies Schrijf audiobestand uit."}, {"start": 6.79, "end": 8.06, "text": "Selecteer je opname."}, {"start": 8.39, "end": 12.22, "text": "Kies of je sprekers wilt\nonderscheiden en klik op Schrijf uit."}, {"start": 12.31, "end": 15.3, "text": "Controleer daarna de tekst\nen pas hem eventueel aan."}, {"start": 15.350000000000001, "end": 17.9, "text": "Klik op Bewaar om een\ntekstbestand te maken."}, {"start": 18.23, "end": 21.58, "text": "Met Kopieer zet je het hele\ntranscript op je klembord."}]}, {"id": "les-03", "title": "Een vergadering vastleggen", "chapters": [{"start": 0, "title": "Kies of je sprekerlabels wilt"}, {"start": 7.68, "title": "Stop met het vierkantje"}, {"start": 15.36, "title": "Controleer wie wat zei"}, {"start": 25.0, "title": "Bewaar het verslag"}], "captions": [{"start": 0.55, "end": 3.02, "text": "Vraag eerst toestemming\naan de deelnemers."}, {"start": 3.3499999999999996, "end": 7.58, "text": "Kies Neem vergadering op in het\nmenu en zet sprekerherkenning aan."}, {"start": 7.91, "end": 10.540000000000001, "text": "Geef toegang tot je\nmicrofoon en systeemaudio."}, {"start": 10.790000000000001, "end": 12.860000000000001, "text": "Gebruik een koptelefoon tegen echo."}, {"start": 13.190000000000001, "end": 15.260000000000002, "text": "Stop de opname na de vergadering."}, {"start": 15.59, "end": 18.3, "text": "Na het stoppen gaat het\ngeluid naar OpenAI."}, {"start": 18.39, "end": 20.22, "text": "De letters geven de sprekers aan."}, {"start": 20.39, "end": 23.02, "text": "Bij lange opnames kunnen\ndie per deel verschillen."}, {"start": 23.27, "end": 24.939999999999998, "text": "Vervang ze zo nodig door namen."}, {"start": 25.19, "end": 27.82, "text": "Klik op Bewaar en kies de bestemming."}, {"start": 27.830000000000002, "end": 30.27, "text": "Via Toon laatste transcript open je de"}, {"start": 30.27, "end": 33.339999999999996, "text": "oorspronkelijke tekst opnieuw\nzolang Causette draait."}]}]
+const get=id=>document.getElementById(id)
+const nav=document.querySelector('nav')
+// Use the release page for local files and when GitHub limits requests.
+async function linkLatestApp(){
+ const link=get('app-download')
+ const repo=link.href.match(/^https:\/\/github\.com\/([\w.-]+\/[\w.-]+)\/releases\/latest$/)
+ if(location.protocol!=='https:'||!repo)return
+ try{
+  const response=await fetch('https://api.github.com/repos/'+repo[1]+'/releases/latest',{credentials:'omit'})
+  if(!response.ok)return
+  const {assets}=await response.json()
+  const packages=assets.filter(a=>a.name.endsWith('-macOS.zip'))
+  if(packages.length!==1)return
+  const url=packages[0].browser_download_url
+  if(url.startsWith('https://github.com/'+repo[1]+'/releases/download/'))link.href=url
+ }catch{/* Keep the release page as the fallback. */}
+}
+linkLatestApp()
+const timestamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
+function row(element,key,text){
+ const node=document.createElement(element),label=document.createElement('span')
+ label.textContent=key
+ node.append(label,document.createTextNode(text))
+ return node
+}
+lessons.forEach((lesson,i)=>{
+ const link=row('a',String(i+1).padStart(2,'0'),lesson.title)
+ link.href='#'+lesson.id
+ nav.append(link)
+})
+function change(){
+ const lesson=lessons.find(x=>x.id===location.hash.slice(1))||lessons[0]
+ for(const a of nav.children){if(a.hash==='#'+lesson.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
+ document.querySelector('video')?.pause()
+ const v=document.createElement('video')
+ v.controls=true
+ v.playsInline=true
+ v.preload='auto'
+ v.src=lesson.id+'.mp4'
+ get('player').replaceChildren(v)
+ const track=v.addTextTrack('captions','Nederlands','nl')
+ for(const c of lesson.captions)track.addCue(new VTTCue(c.start,c.end,c.text))
+ track.mode='hidden'
+ get('title').textContent=lesson.title
+ get('download').href=v.src
+ get('subtitles').href=lesson.id+'.srt'
+ get('chapters').replaceChildren()
+ for(const c of lesson.chapters){
+   const b=row('button',timestamp(c.start),c.title)
+   b.onclick=()=>{v.currentTime=c.start;v.play().catch(err=>{if(err.name!=='AbortError')console.warn(err.name)})}
+   get('chapters').append(b)
+ }
+ const key='video:'+document.title+':'+lesson.id
+ v.onloadedmetadata=()=>{try{const pos=Number(localStorage.getItem(key));if(pos>1&&pos<v.duration-2)v.currentTime=pos}catch{}}
+ v.onpause=()=>{try{localStorage.setItem(key,String(v.ended?0:v.currentTime))}catch{}}
+}
+window.addEventListener('hashchange',change)
+change()
+</script>
+</html>

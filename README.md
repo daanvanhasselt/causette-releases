@@ -2,6 +2,8 @@
 
 Zet je cursor in een tekstveld en druk op **⌥ Spatie**. Spreek je tekst in en druk nog eens om hem in te voegen. Met **Esc** of het kruisje annuleer je.
 
+[Download Causette voor Mac](https://github.com/daanvanhasselt/causette-releases/releases/latest) · [Bekijk de Nederlandse videolessen](https://daanvanhasselt.github.io/causette-releases/)
+
 ## Aan de slag
 
 1. Pak het zipbestand uit en sleep Causette naar **Programma’s**. Je hebt macOS 15 of nieuwer nodig op een Mac met Apple Silicon of Intel.

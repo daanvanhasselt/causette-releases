@@ -1,0 +1,81 @@
+1
+00:00:00,550 --> 00:00:03,340
+Met Causette dicteer je
+in je favoriete apps.
+
+2
+00:00:03,350 --> 00:00:07,900
+Bewaar je OpenAI-API-sleutel en
+geef toegang voor tekstinvoer.
+
+3
+00:00:07,990 --> 00:00:11,500
+Kies een sneltoets,
+een dicteermodel en je voorkeurstaal.
+
+4
+00:00:11,590 --> 00:00:13,900
+Zet bijzondere namen in je woordenlijst.
+
+5
+00:00:13,990 --> 00:00:15,900
+Druk op Option en spatie.
+
+6
+00:00:16,070 --> 00:00:18,470
+Het golfje beweegt mee met je stem.
+
+7
+00:00:18,470 --> 00:00:20,870
+Met het live model lees je meteen mee.
+
+8
+00:00:20,870 --> 00:00:24,950
+Scrol omhoog om terug te lezen en
+weer omlaag om je stem te volgen.
+
+9
+00:00:24,950 --> 00:00:28,150
+Druk opnieuw op Option en
+spatie om in te voegen.
+
+10
+00:00:28,150 --> 00:00:30,110
+Met Escape annuleer je.
+
+11
+00:00:30,110 --> 00:00:33,750
+Via het golfje in de menubalk
+schrijf je ook audiobestanden uit.
+
+12
+00:00:33,750 --> 00:00:35,630
+Je kunt de tekst nog bewerken.
+
+13
+00:00:35,630 --> 00:00:37,150
+Een vergadering opnemen?
+
+14
+00:00:37,150 --> 00:00:38,790
+Vraag eerst toestemming.
+
+15
+00:00:38,790 --> 00:00:41,990
+Causette neemt je microfoon
+en het geluid van je Mac op.
+
+16
+00:00:41,990 --> 00:00:44,900
+Met sprekerherkenning zie
+je wie wanneer sprak.
+
+17
+00:00:45,030 --> 00:00:47,150
+Kopieer of bewaar je tekst.
+
+18
+00:00:47,150 --> 00:00:49,980
+Via het menu open je het
+laatste transcript opnieuw.
+
