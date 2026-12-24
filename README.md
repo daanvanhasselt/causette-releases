@@ -13,6 +13,12 @@ Zet je cursor in een tekstveld en druk op **⌥ Spatie**. Spreek je tekst in en 
 
 Met het live model zie je de tekst tijdens het spreken. Het venster groeit mee tot tien regels. Scrol omhoog om terug te lezen en weer helemaal omlaag om je stem te volgen. Via **Toon laatste transcript** kun je de oorspronkelijke tekst terughalen zolang de app draait en er geen nieuw transcript is.
 
+## Automatisch starten
+
+Klik op het golfje in de menubalk en kies **Instellingen… → Start bij inloggen**. De optie staat standaard uit. Als macOS om toestemming vraagt, klik dan op **Sta toe in Systeeminstellingen…** en schakel Causette in bij de inlogonderdelen.
+
+Na het inloggen staat Causette klaar in de menubalk. Je start zelf de opname. Zet de schakelaar weer uit om Causette voortaan handmatig te openen.
+
 ## Bestanden en vergaderingen
 
 Kies **Schrijf audiobestand uit** of **Neem vergadering op** in het menu. Je kunt sprekers laten onderscheiden, de tekst bewerken, kopiëren en bewaren. Bij lange opnames kan dezelfde spreker per deel een andere letter krijgen. De woordenlijst werkt alleen zonder sprekerlabels.
