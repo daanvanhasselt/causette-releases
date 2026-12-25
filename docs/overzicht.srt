@@ -1,90 +1,92 @@
 1
-00:00:00,550 --> 00:00:03,380
+00:00:00,550 --> 00:00:03,260
 Met Causette dicteer je
 in je favoriete apps.
 
 2
-00:00:03,430 --> 00:00:07,940
-Bewaar je OpenAI-API-sleutel en
-geef toegang voor tekstinvoer.
+00:00:03,510 --> 00:00:06,190
+Kies bij App language
+voor Nederlands, bewaar
 
 3
-00:00:08,070 --> 00:00:10,310
-Zet Start bij inloggen aan om Causette
+00:00:06,190 --> 00:00:08,620
+je sleutel en geef
+toegang voor tekstinvoer.
 
 4
-00:00:10,310 --> 00:00:13,260
-automatisch te openen
-zodra je inlogt op je Mac.
+00:00:08,870 --> 00:00:10,700
+Start automatisch bij het inloggen.
 
 5
-00:00:13,350 --> 00:00:16,700
-Kies een sneltoets,
-een dicteermodel en je voorkeurstaal.
+00:00:10,950 --> 00:00:14,300
+Kies je sneltoets,
+dicteermodel en gesproken taal.
 
 6
-00:00:16,950 --> 00:00:19,340
-Zet bijzondere namen in je woordenlijst.
+00:00:14,550 --> 00:00:16,460
+Voeg namen toe aan je woordenlijst.
 
 7
-00:00:19,430 --> 00:00:21,180
-Druk op Option en spatie.
+00:00:16,710 --> 00:00:19,780
+Druk op Option en spatie
+en begin te praten.
 
 8
-00:00:21,430 --> 00:00:23,420
+00:00:19,830 --> 00:00:22,020
 Het golfje beweegt mee met je stem.
 
 9
-00:00:23,670 --> 00:00:25,900
-Met het live model lees je meteen mee.
+00:00:22,070 --> 00:00:24,220
+Bij lange teksten scrolt het venster mee.
 
 10
-00:00:26,150 --> 00:00:30,070
-Scrol omhoog om terug te lezen en
-weer omlaag om je stem te volgen.
+00:00:24,470 --> 00:00:26,380
+Scrol omhoog om terug te lezen.
 
 11
-00:00:30,070 --> 00:00:33,190
-Druk opnieuw op Option en
-spatie om in te voegen.
+00:00:26,550 --> 00:00:29,900
+Druk opnieuw om in te voegen
+of annuleer met Escape.
 
 12
-00:00:33,190 --> 00:00:35,030
-Met Escape annuleer je.
+00:00:30,150 --> 00:00:32,940
+Via het menu schrijf je
+ook audiobestanden uit.
 
 13
-00:00:35,030 --> 00:00:38,710
-Via het golfje in de menubalk
-schrijf je ook audiobestanden uit.
+00:00:33,030 --> 00:00:35,420
+Neem vergaderingen alleen
+met toestemming op.
 
 14
-00:00:38,710 --> 00:00:40,497
-Je kunt de tekst nog bewerken.
+00:00:35,590 --> 00:00:37,300
+Laat sprekers onderscheiden.
 
 15
-00:00:40,497 --> 00:00:41,937
-Een vergadering opnemen?
+00:00:37,350 --> 00:00:40,820
+Bewerk je tekst, kopieer
+hem of bewaar een bestand.
 
 16
-00:00:41,937 --> 00:00:43,470
-Vraag eerst toestemming.
+00:00:40,870 --> 00:00:43,660
+Onder Transcripts staan
+je drie laatste teksten.
 
 17
-00:00:43,470 --> 00:00:46,630
-Causette neemt je microfoon
-en het geluid van je Mac op.
+00:00:43,910 --> 00:00:46,620
+Kies Alle transcripts
+voor de bibliotheek.
 
 18
-00:00:46,630 --> 00:00:49,630
-Met sprekerherkenning zie
-je wie wanneer sprak.
+00:00:46,710 --> 00:00:49,620
+Zoek, filter of verwijder een transcript.
 
 19
-00:00:49,630 --> 00:00:51,750
-Kopieer of bewaar je tekst.
+00:00:49,670 --> 00:00:51,420
+Je teksten blijven op je Mac.
 
 20
-00:00:51,750 --> 00:00:54,620
-Via het menu open je het
-laatste transcript opnieuw.
+00:00:51,590 --> 00:00:54,220
+In de instellingen kun je
+het bewaren uitzetten.
 

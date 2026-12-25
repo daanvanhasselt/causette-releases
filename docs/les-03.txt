@@ -1,0 +1,7 @@
+Vraag eerst toestemming aan de deelnemers. Kies Neem vergadering op in het menu en zet sprekerherkenning aan.
+
+Geef toegang tot je microfoon en systeemaudio. Gebruik een koptelefoon tegen echo. Stop de opname na de vergadering.
+
+Na het stoppen gaat het geluid naar OpenAI. De letters geven de sprekers aan. Bij lange opnames kunnen die per deel verschillen. Vervang ze zo nodig door namen.
+
+Klik op Bewaar en kies de bestemming. Onder Transcripts kun je de oorspronkelijke tekst opnieuw openen.

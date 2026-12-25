@@ -1,54 +1,50 @@
 1
-00:00:00,550 --> 00:00:03,020
+00:00:00,550 --> 00:00:02,940
 Vraag eerst toestemming
 aan de deelnemers.
 
 2
-00:00:03,350 --> 00:00:07,580
+00:00:03,350 --> 00:00:07,500
 Kies Neem vergadering op in het
 menu en zet sprekerherkenning aan.
 
 3
-00:00:07,910 --> 00:00:10,540
+00:00:07,830 --> 00:00:10,620
 Geef toegang tot je
 microfoon en systeemaudio.
 
 4
-00:00:10,790 --> 00:00:12,860
+00:00:10,870 --> 00:00:13,220
 Gebruik een koptelefoon tegen echo.
 
 5
-00:00:13,190 --> 00:00:15,260
+00:00:13,350 --> 00:00:15,420
 Stop de opname na de vergadering.
 
 6
-00:00:15,590 --> 00:00:18,300
+00:00:15,750 --> 00:00:18,220
 Na het stoppen gaat het
 geluid naar OpenAI.
 
 7
-00:00:18,390 --> 00:00:20,220
+00:00:18,470 --> 00:00:20,300
 De letters geven de sprekers aan.
 
 8
-00:00:20,390 --> 00:00:23,020
+00:00:20,550 --> 00:00:22,940
 Bij lange opnames kunnen
 die per deel verschillen.
 
 9
-00:00:23,270 --> 00:00:24,940
+00:00:23,190 --> 00:00:24,860
 Vervang ze zo nodig door namen.
 
 10
-00:00:25,190 --> 00:00:27,820
+00:00:25,110 --> 00:00:27,260
 Klik op Bewaar en kies de bestemming.
 
 11
-00:00:27,830 --> 00:00:30,270
-Via Toon laatste transcript open je de
-
-12
-00:00:30,270 --> 00:00:33,340
-oorspronkelijke tekst opnieuw
-zolang Causette draait.
+00:00:27,510 --> 00:00:31,020
+Onder Transcripts kun je de
+oorspronkelijke tekst opnieuw openen.
 

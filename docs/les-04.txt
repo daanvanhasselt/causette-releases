@@ -1,0 +1,13 @@
+Klik op het golfje in de menubalk en open Transcripts. Je ziet de eerste woorden van je drie meest recente teksten. Klik op een tekst om hem te openen.
+
+Kies Alle transcripts om verder terug te kijken. Links staan de nieuwste teksten bovenaan. Klik op een regel om rechts het hele transcript te lezen.
+
+Druk op Command F en zoek bijvoorbeeld naar kleurstalen. De eerste treffer licht op. Met het filter naast het zoekveld kies je een dictaat, vergadering of audiobestand.
+
+Klik op Kopieer voor de hele tekst. Met de pijl ernaast bewaar je een tekstbestand.
+
+Dubbelklik in de lijst om een bewerkbare kopie te openen. Pas bijvoorbeeld de namen van de sprekers aan. Het origineel blijft in de bibliotheek staan.
+
+Een tekst niet meer nodig? Klik op de prullenmand en bevestig dat je het transcript wilt verwijderen.
+
+Causette bewaart standaard de tekst op je Mac, zonder audio. Zet deze optie uit om nieuwe teksten buiten de bibliotheek te houden. Eerdere teksten blijven bewaard.

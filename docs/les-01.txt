@@ -1,0 +1,13 @@
+Causette start in het Engels. Kies bij App language voor Nederlands. Met System volg je de taal van je Mac.
+
+Bewaar je sleutel voor de API van OpenAI. Kies Geef toegang en sta Causette toe bij Toegankelijkheid.
+
+Wil je Causette meteen in de menubalk zien als je inlogt? Zet Start bij inloggen aan. Geef zo nodig toestemming in Systeeminstellingen.
+
+Kies bij Gesproken taal voor Nederlands en gebruik het live model. Voeg Studio Marijn toe om de herkenning van die naam te verbeteren.
+
+Klik in je bericht. Druk op Option en spatie en sta het gebruik van je microfoon toe. Het streepje links beweegt zodra je praat.
+
+Het venster groeit mee tot tien regels. Scrol omhoog om het begin terug te lezen. Zodra je weer onderaan bent, volgt de tekst je stem vanzelf.
+
+Druk weer op Option en spatie om de tekst in te voegen. Houd je cursor op dezelfde plek. Met Escape of het kruisje annuleer je.

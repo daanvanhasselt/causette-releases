@@ -1,33 +1,33 @@
 1
-00:00:00,550 --> 00:00:01,900
-Kies je voorkeurstaal.
+00:00:00,550 --> 00:00:02,540
+Kies de taal waarin je spreekt.
 
 2
-00:00:01,990 --> 00:00:06,660
+00:00:02,630 --> 00:00:07,060
 Klik in de menubalk op het golfje
 en kies Schrijf audiobestand uit.
 
 3
-00:00:06,790 --> 00:00:08,060
+00:00:07,190 --> 00:00:08,460
 Selecteer je opname.
 
 4
-00:00:08,390 --> 00:00:12,220
+00:00:08,790 --> 00:00:12,620
 Kies of je sprekers wilt
 onderscheiden en klik op Schrijf uit.
 
 5
-00:00:12,310 --> 00:00:15,300
+00:00:12,870 --> 00:00:15,580
 Controleer daarna de tekst
 en pas hem eventueel aan.
 
 6
-00:00:15,350 --> 00:00:17,900
+00:00:15,830 --> 00:00:18,580
 Klik op Bewaar om een
 tekstbestand te maken.
 
 7
-00:00:18,230 --> 00:00:21,580
+00:00:18,710 --> 00:00:21,980
 Met Kopieer zet je het hele
 transcript op je klembord.
 

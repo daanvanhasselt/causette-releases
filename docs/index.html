@@ -1,36 +1,307 @@
 <!doctype html>
 <html lang="nl">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Causette in beeld</title>
 <style>
-*{box-sizing:border-box}body{margin:0 auto;padding:5vw;max-width:1510px;background:#0b1c22;color:#fafaff;font:16px/1.5 system-ui}
-header,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
-header{margin-bottom:28px}
-#app-download{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 10px;border-radius:12px;background:#a6e9d8;color:#101827;font-weight:650;text-decoration:none}
-#app-download:hover{background:#c2f6e8}
-#app-download:focus-visible{outline:3px solid white;outline-offset:4px}
-@media(max-width:600px){#app-download{width:100%}header{margin-bottom:18px}}
-h1{margin:0;font-size:clamp(28px,4vw,48px);letter-spacing:-.04em}h2{font-size:22px;margin-top:0}
-main,header{display:grid;grid-template-columns: minmax(0,1fr) minmax(260px,28%);gap:32px}
-video{width:100%;aspect-ratio:16/9;background:#080913;display:block;border-radius:16px}
-a{color:#babaff;text-underline-offset:4px}nav{display:flex;flex-direction:column;gap:4px;margin-bottom:32px}
-nav a,button{display:flex;align-items:baseline;gap:14px;padding:12px;border-radius:10px;text-decoration:none;text-align:left;color:inherit}
-nav a[aria-current],a:hover,button:hover{background:#1a3940}span{font-variant-numeric:tabular-nums;color:#a6e9d8}
-button{border:none;background:none;cursor:pointer;width:100%;font:inherit;font-size:15px}
-footer{padding:18px 0;color:#b5b7c8;font-size:14px}footer strong{font-size:18px;color:white}
-@media(max-width:850px){header{display:flex;gap:14px}#app-download{padding-inline:19px}main{grid-template-columns:1fr;gap:8px}body{padding:4vw}}
+:root {
+  color-scheme: dark;
+  --bg: #101314; --surface: #191d1f; --line: #2d3335;
+  --text: #f3f6f7; --muted: #a7b1b5; --mint: #95e9d1; --wash: #1c3531;
+  --gap: clamp(24px, 3vw, 48px);
+  --side: clamp(295px, 25vw, 356px);
+  --work-height: max(575px, 100dvh - 105px);
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text); background: var(--bg);
+}
+* { box-sizing: border-box }
+body { margin: 0 auto; width: min(94%, 1440px); padding-bottom: 18px }
+h1,h2,p { margin: 0 }
+h1 { font-size: clamp(18px, 1.65vw, 25px); letter-spacing: -.025em; line-height: 1.25 }
+h2 { font-size: 17px; letter-spacing: -.02em; line-height: 1.35 }
+a,button { text-decoration: none; color: inherit; -webkit-tap-highlight-color: transparent }
+button { border: 0; background: none; padding: 0; cursor: pointer; font: inherit; text-align: left }
+a:focus-visible, button:focus-visible, [tabindex]:focus-visible, select:focus-visible {
+  outline: 2px solid var(--mint); outline-offset: 3px; border-radius: 4px
+}
+svg { flex: none; width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.8 }
+.bar, .brand, .meta, .resources, .tools, .section-head, #follow, .action {
+  display: flex; align-items: center; gap: 12px
+}
+.bar,.section-head,.meta { justify-content: space-between }
+.bar { padding: 12px 0; border-bottom: 1px solid var(--line); margin-bottom: 18px }
+.brand { font-size: 21px; font-weight: 650; letter-spacing: -.035em; gap: 10px }
+.brand img { margin-left: -5px }
+.brand small { font-size: 16px; font-weight: 450; color: var(--muted); letter-spacing: -.01em; border-left: 1px solid #444d4e; padding-left: 14px; margin-left: 4px }
+#browse { margin-left: auto }
+#browse, #find { gap: 9px; padding: 0 12px; min-height: 41px; border-radius: 10px; background: var(--surface); color: var(--text); font-size: 14px }
+#browse:hover, #find:hover { background: var(--line) }
+kbd { font: inherit; font-size: 12px; padding: 0 6px; border: 1px solid #444d4e; border-radius: 4px; color: var(--muted) }
+body:has(dialog[open]) { overflow: hidden }
+dialog { padding: 0; width: min(610px,94vw); max-width: 94vw; margin: min(14dvh,110px) auto auto; border: 1px solid #384144; border-radius: 16px; background: var(--surface); color: var(--text); box-shadow: 0 20px 70px #0008 }
+dialog::backdrop { background: #020607ae; backdrop-filter: blur(5px) }
+.query { display: flex; align-items: center; gap: 12px; padding: 8px 10px 8px 20px; border-bottom: 1px solid #394245 }
+.query > svg { width: 21px; height: 21px; color: var(--mint) }
+#query { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; padding: 0; color: inherit; font: inherit; font-size: 17px }
+#query::placeholder { color: var(--muted) }
+.close { display: grid; place-items: center; width: 40px; height: 40px; color: var(--muted) }
+.close:hover { color: var(--text) }
+#summary { padding: 14px 21px 8px; color: var(--muted); font-size: 13px }
+#hits { max-height: min(53dvh,480px); padding: 0 8px 8px; display: grid; gap: 3px }
+.hit { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 3px 14px; align-items: baseline; padding: 11px 13px; border-radius: 9px; cursor: pointer; font-size: 14px; overflow-wrap: anywhere }
+.hit strong { font-weight: 590; font-size: 15px }
+.hit span { grid-column: 1 / -1; color: #c3ccce }
+.hit[aria-selected=true] { background: var(--wash); box-shadow: inset 0 0 0 1px #385952 }
+.hit[aria-selected=true] time { color: var(--mint) }
+.hit:hover { background: #2a3737 }
+.hit mark { background: transparent; color: var(--mint); font-weight: 650 }
+.action { gap: 7px; color: var(--muted); font-size: 13px; font-weight: 500; min-height: 32px }
+.action:hover, .jump:hover, .chapter:hover { color: var(--mint) }
+#app-download { background: var(--mint); color: #0c2621; justify-content: center; padding: 10px 16px; font-size: 14px; font-weight: 620; border-radius: 10px }
+#app-download:hover { background: #b6f5e3 }
+main { display: grid; grid-template-columns: minmax(0, 1fr) var(--side); gap: var(--gap) }
+.viewer,aside { min-width: 0 }
+#player { background: #060909; border-radius: 13px; overflow: hidden }
+video { display: block; width: 100%; aspect-ratio: 16 / 9 }
+.meta { padding: 13px 0 15px; flex-wrap: wrap; row-gap: 4px }
+.resources { gap: 18px }
+.resources > * { white-space: nowrap }
+.dialog-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px 10px 22px; border-bottom: 1px solid var(--line) }
+.dialog-head h2 { font-size: 19px }
+#sharing { width: min(475px,94vw); margin: auto }
+.share-body { padding: 18px 22px 22px }
+#moment { font-size: 16px; font-weight: 580; overflow-wrap: anywhere }
+#where { display: flex; align-items: baseline; gap: 10px; font-size: 14px; color: var(--muted); margin: 4px 0 16px }
+#where time { color: var(--mint); font-weight: 600 }
+.copy-row { display: flex; gap: 8px; flex-wrap: wrap }
+#permalink { min-width: 130px; flex: 1; background: var(--bg); color: var(--text); border: 1px solid #444d4e; border-radius: 8px; padding: 9px 10px; font: 15px/1.4 ui-monospace, monospace }
+#permalink:focus-visible { outline: 2px solid var(--mint); outline-offset: 1px }
+#copy { border-radius: 8px; padding: 10px 15px; background: var(--mint); color: #0c2621; font-size: 14px; font-weight: 600; text-align: center; flex: 1 0 auto }
+#share-note { margin-top: 12px; font-size: 14px; color: var(--muted) }
+#copy-status:not(:empty) { margin-top: 10px; color: var(--mint); font-size: 14px }
+.section-head { min-height: 36px }
+.tools { gap: 20px }
+.reading { border-top: 1px solid var(--line); padding-top: 11px }
+#follow { font-size: 13px; gap: 8px; color: var(--muted); white-space: nowrap; min-height: 36px }
+#follow::after { content: ''; width: 30px; height: 18px; border-radius: 12px; background: radial-gradient(circle at 9px center,#fff 6px,transparent 7px) #555e61 }
+#follow[aria-checked=true]::after { background: radial-gradient(circle at 21px center,#10352d 6px,transparent 7px) var(--mint) }
+.scroll { overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #445152 transparent }
+#transcript { position: relative; margin-top: 6px; height: clamp(146px, 24vh, 300px); padding: 0 8px 0 0 }
+.line { display: grid; grid-template-columns: 3.35em minmax(0,1fr); align-items: baseline; padding: 6px 3px 8px; font-size: 16px; line-height: 1.7; color: #b5bfc2 }
+.sentence.reading-now { color: var(--text); background: rgb(149 233 209 / 7%); border-radius: 4px; box-shadow: 0 0 0 2px rgb(149 233 209 / 7%); -webkit-box-decoration-break: clone; box-decoration-break: clone }
+.line p { max-width: 82ch; white-space: pre-wrap; overflow-wrap: anywhere }
+.jump,time,.number { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; font-weight: 500; letter-spacing: .01em }
+.jump { padding: 2px 0; width: fit-content }
+.current .jump { color: var(--mint) }
+.word { cursor: pointer }
+.word:hover { color: var(--mint) }
+.word.spoken { text-decoration: underline solid var(--mint) 1.5px; text-underline-offset: 4px; text-decoration-skip-ink: none }
+aside { display: flex; flex-direction: column; gap: 23px }
+aside .section-head { margin: 0 0 10px }
+.count { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums }
+nav { display: grid; gap: 4px; max-height: 36vh }
+nav a, .chapter { display: grid; align-items: center; font-size: 14px; gap: 12px; line-height: 1.4; width: 100%; border-radius: 9px; overflow-wrap: anywhere }
+nav a { grid-template-columns: 28px 1fr auto; min-height: 52px; padding: 9px 12px; font-weight: 530 }
+nav a:hover, .chapter:hover { background: var(--surface) }
+nav a[aria-current] { background: var(--wash); color: var(--mint) }
+nav a[aria-current] time { color: var(--mint) }
+.number { background: #252a2d; font-size: 12px; display: grid; width: 28px; height: 28px; place-items: center; border-radius: 7px }
+[aria-current] .number { background: var(--mint); color: #122623 }
+.number svg { fill: currentColor; stroke: none; width: 16px }
+.outline { border-top: 1px solid var(--line); padding-top: 17px }
+#chapters { max-height: max(260px, 47vh) }
+.chapter { grid-template-columns: 42px 1fr; color: #c3ccce; padding: 9px 12px; min-height: 40px; gap: 8px }
+.chapter[aria-current],.chapter[aria-current] time { color: var(--mint) }
+.chapter[aria-current] { box-shadow: inset 3px 0 var(--mint); border-radius: 2px 8px 8px 2px; background: #192323 }
+nav a:focus-visible,.chapter:focus-visible { outline-offset: -2px }
+#mobile { display: none }
+#contents { width: min(1060px,94vw); margin: auto; max-height: 90dvh; overflow: hidden }
+#contents[open] { display: flex; flex-direction: column }
+#contents .dialog-head { padding: 18px 18px 18px 28px }
+#contents h2 { font-size: 23px; letter-spacing: -.035em }
+#stats { margin-top: 4px; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums }
+#catalog { --columns: 3; --gutter: 28px; display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: 20px var(--gutter); padding: 22px 24px 24px }
+#catalog section:first-child { grid-column: 1 / -1; border-bottom: 1px solid #343c3e; padding-bottom: 20px }
+#catalog section:first-child .topics { columns: var(--columns); column-gap: var(--gutter) }
+#catalog h3 { margin: 0 0 8px; font-size: 16px; font-weight: 610; letter-spacing: -.015em }
+#catalog a { display: grid; align-items: center; overflow-wrap: anywhere; border-radius: 8px; gap: 10px; padding: 5px 8px; line-height: 1.4 }
+#catalog a:hover { background: #2a3335; color: var(--mint) }
+#catalog a:focus-visible { outline-offset: -2px }
+.course { grid-template-columns: 28px 1fr auto; min-height: 40px }
+.course .number { background: #2a3335; color: #c1cccf }
+.course[aria-current] .number { color: #0c2621; background: var(--mint) }
+#catalog .topic { font-size: 14px; color: #c3ccce; grid-template-columns: 37px minmax(0,1fr); min-height: 36px; break-inside: avoid }
+#catalog .topic[aria-current] { background: var(--wash); color: var(--mint) }
+.topic[aria-current] time { color: var(--mint) }
+@media (min-width: 1001px) and (max-width: 1120px) {
+  #catalog { --gutter: 16px }
+  #catalog h3 { font-size: 15px }
+}
+@media (max-width: 1000px) {
+  #catalog { --columns: 2; --gutter: 16px }
+}
+@media (max-width: 700px) {
+  #catalog { --columns: 1; padding: 14px 10px 20px; gap: 14px }
+  #catalog section:not(:last-child) { border-bottom: 1px solid #343c3e; padding-bottom: 14px }
+  #catalog .topic { min-height: 44px }
+  #catalog h3 { margin-bottom: 3px }
+  #contents .dialog-head { padding: 14px 8px 14px 18px }
+  #contents h2 { font-size: 20px }
+  #stats { font-size: 13px }
+}
+@media (min-width: 901px) {
+  /* Keep the video, controls and at least three lines of speech visible together. */
+  body { max-width: max(880px, calc((var(--work-height) - 280px) * 16 / 9 + var(--gap) + var(--side))) }
+  .viewer, aside { height: var(--work-height); min-height: 0 }
+  .viewer { display: flex; flex-direction: column }
+  .outline { display: flex; flex-direction: column; min-height: 0 }
+  #chapters { max-height: none }
+  nav { max-height: 32vh }
+  .chapter { min-height: 36px; padding-block: 7px }
+}
+@media (min-width: 901px) and (max-height: 835px) {
+  nav a { min-height: 44px; padding-block: 7px }
+  aside { gap: 16px }
+  .outline { padding-top: 12px }
+  .chapter { min-height: 33px; padding-block: 6px }
+  aside .section-head { margin-bottom: 6px }
+  #transcript { height: 0; min-height: 140px; flex: 1; max-height: 330px }
+  .reading { display: flex; flex: 1; flex-direction: column; min-height: 0 }
+  #player,.meta { flex: none }
+}
+@media (max-width: 900px) {
+  body { width: min(92%, 760px) }
+  main { display: block }
+  .bar { padding: 12px 0; margin-bottom: 12px; flex-wrap: wrap }
+  .playlist { display: none }
+  #mobile { display: block; width: 100%; position: relative; margin-bottom: 12px }
+  select { font: inherit; font-size: 15px; width: 100%; min-height: 42px; padding: 0 10px; border-radius: 9px; background: var(--surface); border: 1px solid var(--line); color: var(--text) }
+  .outline { margin-top: 18px }
+  #chapters { max-height: none }
+  #transcript { height: clamp(185px, 30dvh, 310px) }
+  #browse span, #find span, kbd { display: none }
+  #browse, #find { min-width: 42px; justify-content: center }
+}
+@media (max-width: 585px) {
+  .bar { flex-wrap: wrap; gap: 8px; border: 0; margin: 0 }
+  #app-download { width: 100% }
+  #permalink { flex-basis: 100%; font-size: 16px }
+  dialog { margin-top: 3dvh }
+  #hits { max-height: 40dvh }
+  .query { gap: 8px; padding-left: 14px }
+  #query { font-size: 16px }
+  .brand { font-size: 19px }
+  .brand small { display: none }
+  .brand img { width: 38px; height: 38px }
+  .brand small { font-size: 15px }
+  .meta { padding: 16px 0 8px }
+  .resources { flex-basis: 100%; gap: 14px; flex-wrap: wrap }
+  .tools { gap: 14px }
+  .tools .action { width: 30px; min-height: 38px; justify-content: center }
+  .tools .action span { display: none }
+  .line { font-size: 16px; grid-template-columns: 3em 1fr }
+  .chapter { min-height: 44px }
+  #transcript { overscroll-behavior: auto }
+}
 </style>
-<header><h1>Causette in beeld</h1><a id="app-download" href="https://github.com/daanvanhasselt/causette-releases/releases/latest" target="_blank" rel="noopener noreferrer">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
-Download Causette voor Mac</a></header>
-<main><section><div id="player"></div><footer><strong id="title"></strong>
-<a id="download" download>Video downloaden</a><a id="subtitles" download>Ondertitels</a></footer></section>
-<aside><nav aria-label="Lessen"></nav><h2>In deze les</h2><div id="chapters"></div></aside></main>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true">
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+  <symbol id="glass" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+</svg>
+<header class="bar">
+  <div class="brand"><img width="44" height="44" alt="" src="data:image/png;base64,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">Causette<small>Videolessen</small></div>
+  <button class="action" id="browse" aria-label="Inhoudsopgave" aria-haspopup="dialog" title="Inhoudsopgave">
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2" stroke-width="2.3"/></svg><span>Inhoudsopgave</span>
+  </button>
+  <button class="action" id="find" aria-label="Zoek in alle lessen" aria-haspopup="dialog" aria-keyshortcuts="/" title="Zoek in alle lessen (/)">
+    <svg aria-hidden="true"><use href="#glass"/></svg><span>Zoeken</span><kbd aria-hidden="true">/</kbd>
+  </button>
+  <a id="app-download" class="action" href="https://github.com/daanvanhasselt/causette-releases/releases/latest" target="_blank" rel="noopener noreferrer">
+    <svg aria-hidden="true"><use href="#down"/></svg>Download Causette voor Mac
+  </a>
+</header>
+<dialog id="search" aria-label="Zoek in alle lessen">
+  <div class="query">
+    <svg aria-hidden="true"><use href="#glass"/></svg>
+    <input autofocus id="query" type="text" role="combobox" aria-label="Zoek in alle lessen" placeholder="Zoek in alle lessen" aria-autocomplete="list" aria-expanded="true" aria-controls="hits" autocomplete="off" spellcheck="false" enterkeyhint="go">
+    <button class="close" id="dismiss" aria-label="Sluiten" title="Sluiten (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+  </div>
+  <p id="summary" role="status"></p>
+  <div class="scroll" id="hits" role="listbox" aria-label="Zoekresultaten"></div>
+</dialog>
+<dialog id="contents" aria-labelledby="contents-title">
+  <div class="dialog-head">
+    <div><h2 id="contents-title">Inhoudsopgave</h2><p id="stats"></p></div>
+    <button class="close" aria-label="Sluiten" title="Sluiten (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+  </div>
+  <div id="catalog" class="scroll"></div>
+</dialog>
+<dialog id="sharing" aria-labelledby="share-title">
+  <div class="dialog-head">
+    <h2 id="share-title">Deel dit moment</h2>
+    <button class="close" aria-label="Sluiten" title="Sluiten (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+  </div>
+  <div class="share-body">
+    <p id="moment"></p>
+    <p id="where"></p>
+    <div class="copy-row">
+      <input id="permalink" type="text" readonly aria-label="Link of tijdcode" aria-describedby="share-note">
+      <button autofocus id="copy">Kopieer</button>
+    </div>
+    <p id="share-note"></p>
+    <p id="copy-status" role="status"></p>
+  </div>
+</dialog>
+<main>
+  <section class="viewer" aria-labelledby="title">
+    <div id="mobile"><select aria-label="Kies een les"></select></div>
+    <div id="player"></div>
+    <div class="meta">
+      <h1 id="title"></h1>
+      <div class="resources">
+        <button id="share" class="action" aria-haspopup="dialog" title="Deel dit moment" aria-label="Deel dit moment">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 15V3m-4 4 4-4 4 4M7 10H4v11h16V10h-3"/></svg>Delen
+        </button>
+        <a class="action" id="download" download aria-label="Video downloaden"><svg aria-hidden="true"><use href="#down"/></svg>Video</a>
+        <a class="action" id="subtitles" download aria-label="Ondertitels downloaden"><svg aria-hidden="true"><use href="#down"/></svg>Ondertitels</a>
+      </div>
+    </div>
+    <section class="reading" aria-labelledby="transcript-title">
+      <div class="section-head">
+        <h2 id="transcript-title">Transcript</h2>
+        <div class="tools">
+          <a class="action" id="text-file" download aria-label="Transcript downloaden" title="Transcript downloaden">
+            <svg aria-hidden="true"><use href="#down"/></svg><span>Tekst</span>
+          </a>
+          <button type="button" id="follow" role="switch" aria-checked="true" aria-controls="transcript">Meescrollen</button>
+        </div>
+      </div>
+      <div id="transcript" class="scroll" tabindex="0" role="region" aria-label="Gesproken tekst"></div>
+    </section>
+  </section>
+  <aside>
+    <section class="playlist">
+      <div class="section-head"><h2>Lessen</h2><span class="count" id="total"></span></div>
+      <nav class="scroll" aria-label="Lessen"></nav>
+    </section>
+    <section class="outline">
+      <div class="section-head"><h2>In deze les</h2><span class="count" id="position"></span></div>
+      <div id="chapters" class="scroll"></div>
+    </section>
+  </aside>
+</main>
 <script>
-const lessons=[{"id": "overzicht", "title": "Causette in één minuut", "chapters": [{"start": 0, "title": "Stel Causette in"}, {"start": 7.92, "title": "Start bij inloggen"}, {"start": 13.24, "title": "Kies je taal en eigen woorden"}, {"start": 19.32, "title": "Dicteer met Option en spatie"}, {"start": 25.96, "title": "Lees terug terwijl je spreekt"}, {"start": 35.0, "title": "Schrijf een bestand uit"}, {"start": 40.48, "title": "Neem een vergadering op"}, {"start": 46.6, "title": "Bewaar je transcript"}], "captions": [{"start": 0.55, "end": 3.3800000000000003, "text": "Met Causette dicteer je\nin je favoriete apps."}, {"start": 3.4299999999999997, "end": 7.94, "text": "Bewaar je OpenAI-API-sleutel en\ngeef toegang voor tekstinvoer."}, {"start": 8.07, "end": 10.31, "text": "Zet Start bij inloggen aan om Causette"}, {"start": 10.31, "end": 13.260000000000002, "text": "automatisch te openen\nzodra je inlogt op je Mac."}, {"start": 13.350000000000001, "end": 16.7, "text": "Kies een sneltoets,\neen dicteermodel en je voorkeurstaal."}, {"start": 16.95, "end": 19.34, "text": "Zet bijzondere namen in je woordenlijst."}, {"start": 19.43, "end": 21.18, "text": "Druk op Option en spatie."}, {"start": 21.43, "end": 23.419999999999998, "text": "Het golfje beweegt mee met je stem."}, {"start": 23.67, "end": 25.9, "text": "Met het live model lees je meteen mee."}, {"start": 26.150000000000002, "end": 30.07, "text": "Scrol omhoog om terug te lezen en\nweer omlaag om je stem te volgen."}, {"start": 30.07, "end": 33.19, "text": "Druk opnieuw op Option en\nspatie om in te voegen."}, {"start": 33.19, "end": 35.029999999999994, "text": "Met Escape annuleer je."}, {"start": 35.029999999999994, "end": 38.709999999999994, "text": "Via het golfje in de menubalk\nschrijf je ook audiobestanden uit."}, {"start": 38.709999999999994, "end": 40.497, "text": "Je kunt de tekst nog bewerken."}, {"start": 40.497, "end": 41.937, "text": "Een vergadering opnemen?"}, {"start": 41.937, "end": 43.47, "text": "Vraag eerst toestemming."}, {"start": 43.47, "end": 46.629999999999995, "text": "Causette neemt je microfoon\nen het geluid van je Mac op."}, {"start": 46.629999999999995, "end": 49.629999999999995, "text": "Met sprekerherkenning zie\nje wie wanneer sprak."}, {"start": 49.629999999999995, "end": 51.75, "text": "Kopieer of bewaar je tekst."}, {"start": 51.75, "end": 54.62, "text": "Via het menu open je het\nlaatste transcript opnieuw."}]}, {"id": "les-01", "title": "Je eerste dictaat", "chapters": [{"start": 0, "title": "Geef toegang voor tekstinvoer"}, {"start": 8.4, "title": "Open Causette automatisch"}, {"start": 16.56, "title": "Zet elke naam op een eigen regel"}, {"start": 23.04, "title": "Zet de cursor in je bericht"}, {"start": 31.96, "title": "Scrol terug in een lang dictaat"}, {"start": 40.6, "title": "Druk nog eens om in te voegen"}], "captions": [{"start": 0.55, "end": 3.7399999999999998, "text": "Bewaar je sleutel voor de API van OpenAI."}, {"start": 4.07, "end": 8.42, "text": "Kies Geef toegang en sta Causette\ntoe bij Toegankelijkheid."}, {"start": 8.55, "end": 11.510000000000002, "text": "Wil je Causette meteen in de\nmenubalk zien als je inlogt?"}, {"start": 11.510000000000002, "end": 13.700000000000001, "text": "Zet Start bij inloggen aan."}, {"start": 13.83, "end": 16.459999999999997, "text": "Geef zo nodig toestemming\nin Systeeminstellingen."}, {"start": 16.79, "end": 19.18, "text": "Kies Nederlands en het live model."}, {"start": 19.51, "end": 22.939999999999998, "text": "Voeg Studio Marijn toe om de\nherkenning van die naam te verbeteren."}, {"start": 23.27, "end": 24.46, "text": "Klik in je bericht."}, {"start": 24.71, "end": 29.02, "text": "Druk op Option en spatie en sta\nhet gebruik van je microfoon toe."}, {"start": 29.35, "end": 32.02, "text": "Het streepje links\nbeweegt zodra je praat."}, {"start": 32.07, "end": 34.66, "text": "Het venster groeit mee tot tien regels."}, {"start": 34.709999999999994, "end": 37.13999999999999, "text": "Scrol omhoog om het begin terug te lezen."}, {"start": 37.19, "end": 40.66, "text": "Zodra je weer onderaan bent,\nvolgt de tekst je stem vanzelf."}, {"start": 40.709999999999994, "end": 44.19, "text": "Druk weer op Option en spatie\nom de tekst in te voegen."}, {"start": 44.19, "end": 46.17999999999999, "text": "Houd je cursor op dezelfde plek."}, {"start": 46.23, "end": 48.85999999999999, "text": "Met Escape of het kruisje annuleer je."}]}, {"id": "les-02", "title": "Een audiobestand uitschrijven", "chapters": [{"start": 0, "title": "Open het golfje in de menubalk"}, {"start": 6.64, "title": "Open je opname"}, {"start": 15.24, "title": "Bewaar de tekst"}], "captions": [{"start": 0.55, "end": 1.9, "text": "Kies je voorkeurstaal."}, {"start": 1.99, "end": 6.66, "text": "Klik in de menubalk op het golfje\nen kies Schrijf audiobestand uit."}, {"start": 6.79, "end": 8.06, "text": "Selecteer je opname."}, {"start": 8.39, "end": 12.22, "text": "Kies of je sprekers wilt\nonderscheiden en klik op Schrijf uit."}, {"start": 12.31, "end": 15.3, "text": "Controleer daarna de tekst\nen pas hem eventueel aan."}, {"start": 15.350000000000001, "end": 17.9, "text": "Klik op Bewaar om een\ntekstbestand te maken."}, {"start": 18.23, "end": 21.58, "text": "Met Kopieer zet je het hele\ntranscript op je klembord."}]}, {"id": "les-03", "title": "Een vergadering vastleggen", "chapters": [{"start": 0, "title": "Kies of je sprekerlabels wilt"}, {"start": 7.68, "title": "Stop met het vierkantje"}, {"start": 15.36, "title": "Controleer wie wat zei"}, {"start": 25.0, "title": "Bewaar het verslag"}], "captions": [{"start": 0.55, "end": 3.02, "text": "Vraag eerst toestemming\naan de deelnemers."}, {"start": 3.3499999999999996, "end": 7.58, "text": "Kies Neem vergadering op in het\nmenu en zet sprekerherkenning aan."}, {"start": 7.91, "end": 10.540000000000001, "text": "Geef toegang tot je\nmicrofoon en systeemaudio."}, {"start": 10.790000000000001, "end": 12.860000000000001, "text": "Gebruik een koptelefoon tegen echo."}, {"start": 13.190000000000001, "end": 15.260000000000002, "text": "Stop de opname na de vergadering."}, {"start": 15.59, "end": 18.3, "text": "Na het stoppen gaat het\ngeluid naar OpenAI."}, {"start": 18.39, "end": 20.22, "text": "De letters geven de sprekers aan."}, {"start": 20.39, "end": 23.02, "text": "Bij lange opnames kunnen\ndie per deel verschillen."}, {"start": 23.27, "end": 24.939999999999998, "text": "Vervang ze zo nodig door namen."}, {"start": 25.19, "end": 27.82, "text": "Klik op Bewaar en kies de bestemming."}, {"start": 27.830000000000002, "end": 30.27, "text": "Via Toon laatste transcript open je de"}, {"start": 30.27, "end": 33.339999999999996, "text": "oorspronkelijke tekst opnieuw\nzolang Causette draait."}]}]
+'use strict'
+const lessons=[{"id": "overzicht", "title": "Causette in één minuut", "duration": 55.0, "chapters": [{"start": 0, "title": "Kies je app-taal in Settings", "topic": "App-taal en toegang", "text": "Met Causette dicteer je in je favoriete apps. Kies bij App language voor Nederlands, bewaar je sleutel en geef toegang voor tekstinvoer.", "words": [[0.55, 0.71], [0.79, 1.27], [1.35, 1.75], [1.83, 1.91], [1.95, 1.99], [2.07, 2.15], [2.23, 2.63], [2.71, 3.11], [3.51, 3.67], [3.75, 3.83], [3.99, 4.15], [4.23, 4.63], [4.71, 4.79], [4.87, 5.83], [5.91, 6.15], [6.19, 6.23], [6.31, 6.79], [6.87, 6.95], [7.03, 7.19], [7.23, 7.59], [7.63, 7.67], [7.75, 8.47]]}, {"start": 8.68, "title": "Kies je sneltoets en gesproken taal", "topic": "Start bij inloggen en dicteertaal", "text": "Start automatisch bij het inloggen. Kies je sneltoets, dicteermodel en gesproken taal. Voeg namen toe aan je woordenlijst.", "words": [[8.87, 9.11], [9.27, 9.75], [9.79, 9.83], [9.91, 9.99], [10.07, 10.55], [10.95, 11.11], [11.15, 11.19], [11.27, 12.07], [12.19, 12.95], [13.11, 13.19], [13.27, 13.75], [13.83, 14.15], [14.55, 14.71], [14.79, 15.11], [15.15, 15.27], [15.35, 15.43], [15.47, 15.51], [15.59, 16.31]]}, {"start": 16.52, "title": "Dicteer met Option en spatie", "topic": "Dicteren met ⌥ Spatie", "text": "Druk op Option en spatie en begin te praten. Het golfje beweegt mee met je stem.", "words": [[16.71, 16.87], [16.95, 17.11], [17.35, 17.59], [17.67, 17.75], [17.83, 18.39], [18.55, 18.63], [18.75, 18.87], [18.91, 18.95], [19.03, 19.63], [19.83, 19.91], [19.99, 20.39], [20.47, 20.79], [20.83, 21.03], [21.11, 21.19], [21.23, 21.27], [21.35, 21.87]]}, {"start": 21.96, "title": "Lees terug terwijl je spreekt", "topic": "Meescrollen en annuleren", "text": "Bij lange teksten scrolt het venster mee. Scrol omhoog om terug te lezen. Druk opnieuw om in te voegen of annuleer met Escape.", "words": [[22.07, 22.15], [22.23, 22.39], [22.47, 22.87], [22.95, 23.23], [23.27, 23.35], [23.43, 23.75], [23.79, 24.07], [24.47, 24.71], [24.79, 25.27], [25.35, 25.43], [25.51, 25.67], [25.71, 25.75], [25.83, 26.23], [26.55, 26.79], [26.87, 27.27], [27.35, 27.43], [27.51, 27.59], [27.67, 27.75], [27.79, 28.15], [28.31, 28.47], [28.55, 29.03], [29.11, 29.19], [29.43, 29.75]]}, {"start": 29.96, "title": "Neem een vergadering op met toestemming", "topic": "Audiobestanden en vergaderingen", "text": "Via het menu schrijf je ook audiobestanden uit. Neem vergaderingen alleen met toestemming op.", "words": [[30.15, 30.31], [30.39, 30.47], [30.63, 30.79], [30.87, 31.11], [31.15, 31.19], [31.27, 31.43], [31.55, 32.23], [32.39, 32.79], [33.03, 33.19], [33.27, 33.91], [34.03, 34.31], [34.39, 34.47], [34.51, 34.95], [35.07, 35.27]]}, {"start": 35.44, "title": "Bewerk, kopieer of bewaar de tekst", "topic": "Sprekers, bewerken en exporteren", "text": "Laat sprekers onderscheiden. Bewerk je tekst, kopieer hem of bewaar een bestand.", "words": [[35.59, 35.75], [35.79, 36.23], [36.31, 37.15], [37.35, 37.67], [37.71, 37.75], [37.83, 38.39], [38.47, 38.87], [38.95, 39.19], [39.35, 39.51], [39.59, 39.91], [39.95, 39.99], [40.07, 40.67]]}, {"start": 40.76, "title": "Transcripts → Alle transcripts…", "topic": "Recente teksten", "text": "Onder Transcripts staan je drie laatste teksten. Kies Alle transcripts voor de bibliotheek.", "words": [[40.87, 41.03], [41.19, 41.91], [41.99, 42.19], [42.23, 42.31], [42.39, 42.55], [42.63, 43.03], [43.11, 43.51], [43.91, 44.15], [44.31, 44.55], [44.63, 45.27], [45.35, 45.43], [45.47, 45.51], [45.59, 46.47]]}, {"start": 46.6, "title": "Zoek in je lokale bibliotheek", "topic": "Bibliotheek en privacy", "text": "Zoek, filter of verwijder een transcript. Je teksten blijven op je Mac. In de instellingen kun je het bewaren uitzetten.", "words": [[46.71, 47.27], [47.51, 47.75], [47.91, 47.99], [48.07, 48.55], [48.59, 48.63], [48.71, 49.47], [49.67, 49.75], [49.83, 50.23], [50.27, 50.63], [50.71, 50.79], [50.83, 50.87], [50.95, 51.27], [51.59, 51.67], [51.71, 51.75], [51.83, 52.31], [52.39, 52.55], [52.59, 52.63], [52.67, 52.71], [52.79, 53.19], [53.27, 54.07]]}], "captions": [{"start": 0.55, "end": 3.2600000000000002, "text": "Met Causette dicteer je\nin je favoriete apps."}, {"start": 3.51, "end": 6.1899999999999995, "text": "Kies bij App language\nvoor Nederlands, bewaar"}, {"start": 6.1899999999999995, "end": 8.620000000000001, "text": "je sleutel en geef\ntoegang voor tekstinvoer."}, {"start": 8.870000000000001, "end": 10.700000000000001, "text": "Start automatisch bij het inloggen."}, {"start": 10.950000000000001, "end": 14.3, "text": "Kies je sneltoets,\ndicteermodel en gesproken taal."}, {"start": 14.55, "end": 16.459999999999997, "text": "Voeg namen toe aan je woordenlijst."}, {"start": 16.71, "end": 19.779999999999998, "text": "Druk op Option en spatie\nen begin te praten."}, {"start": 19.830000000000002, "end": 22.02, "text": "Het golfje beweegt mee met je stem."}, {"start": 22.07, "end": 24.22, "text": "Bij lange teksten scrolt het venster mee."}, {"start": 24.470000000000002, "end": 26.38, "text": "Scrol omhoog om terug te lezen."}, {"start": 26.55, "end": 29.9, "text": "Druk opnieuw om in te voegen\nof annuleer met Escape."}, {"start": 30.150000000000002, "end": 32.94, "text": "Via het menu schrijf je\nook audiobestanden uit."}, {"start": 33.029999999999994, "end": 35.419999999999995, "text": "Neem vergaderingen alleen\nmet toestemming op."}, {"start": 35.589999999999996, "end": 37.3, "text": "Laat sprekers onderscheiden."}, {"start": 37.349999999999994, "end": 40.81999999999999, "text": "Bewerk je tekst, kopieer\nhem of bewaar een bestand."}, {"start": 40.87, "end": 43.66, "text": "Onder Transcripts staan\nje drie laatste teksten."}, {"start": 43.91, "end": 46.62, "text": "Kies Alle transcripts\nvoor de bibliotheek."}, {"start": 46.709999999999994, "end": 49.62, "text": "Zoek, filter of verwijder een transcript."}, {"start": 49.669999999999995, "end": 51.419999999999995, "text": "Je teksten blijven op je Mac."}, {"start": 51.589999999999996, "end": 54.22, "text": "In de instellingen kun je\nhet bewaren uitzetten."}]}, {"id": "les-01", "title": "Je eerste dictaat", "duration": 55.72, "chapters": [{"start": 0, "title": "Settings → App language → Nederlands", "topic": "App-taal kiezen", "text": "Causette start in het Engels. Kies bij App language voor Nederlands. Met System volg je de taal van je Mac.", "words": [[0.55, 1.03], [1.19, 1.35], [1.39, 1.43], [1.51, 1.59], [1.67, 2.27], [2.47, 2.63], [2.71, 2.79], [2.95, 3.11], [3.19, 3.67], [3.75, 3.83], [3.91, 4.75], [5.03, 5.19], [5.43, 5.67], [5.83, 6.07], [6.11, 6.15], [6.19, 6.23], [6.31, 6.47], [6.55, 6.63], [6.71, 6.79], [6.95, 7.35]]}, {"start": 7.48, "title": "Geef toegang voor tekstinvoer", "topic": "API-sleutel en toegankelijkheid", "text": "Bewaar je sleutel voor de API van OpenAI. Kies Geef toegang en sta Causette toe bij Toegankelijkheid.", "words": [[7.59, 7.83], [7.91, 7.99], [8.03, 8.47], [8.51, 8.55], [8.63, 8.71], [8.79, 9.27], [9.35, 9.43], [9.51, 10.43], [10.71, 10.95], [11.19, 11.43], [11.51, 11.91], [12.07, 12.15], [12.27, 12.39], [12.43, 12.87], [12.91, 13.11], [13.19, 13.27], [13.35, 14.43]]}, {"start": 14.56, "title": "Open Causette automatisch", "topic": "Start bij inloggen", "text": "Wil je Causette meteen in de menubalk zien als je inlogt? Zet Start bij inloggen aan. Geef zo nodig toestemming in Systeeminstellingen.", "words": [[14.71, 14.79], [14.87, 14.95], [15.003, 15.27], [15.35, 15.75], [15.79, 15.83], [15.91, 15.95], [15.99, 16.39], [16.43, 16.63], [16.67, 16.71], [16.79, 16.87], [16.95, 17.67], [17.71, 17.91], [18.07, 18.39], [18.47, 18.55], [18.63, 19.03], [19.11, 19.59], [19.83, 19.99], [20.07, 20.15], [20.23, 20.47], [20.51, 21.03], [21.07, 21.11], [21.19, 22.15]]}, {"start": 22.4, "title": "Zet elke naam op een eigen regel", "topic": "Gesproken taal en eigen woorden", "text": "Kies bij Gesproken taal voor Nederlands en gebruik het live model. Voeg Studio Marijn toe om de herkenning van die naam te verbeteren.", "words": [[22.63, 22.79], [22.87, 22.95], [23.03, 23.51], [23.59, 23.83], [23.91, 24.07], [24.11, 24.71], [24.79, 24.87], [24.95, 25.27], [25.31, 25.35], [25.43, 25.67], [25.87, 26.35], [26.63, 26.79], [26.87, 27.19], [27.27, 27.67], [27.71, 27.91], [27.99, 28.07], [28.11, 28.15], [28.27, 28.63], [28.71, 28.79], [28.83, 28.87], [28.95, 29.11], [29.15, 29.19], [29.27, 30.11]]}, {"start": 30.24, "title": "Zet de cursor in je bericht", "topic": "Opnemen met ⌥ Spatie", "text": "Klik in je bericht. Druk op Option en spatie en sta het gebruik van je microfoon toe. Het streepje links beweegt zodra je praat.", "words": [[30.39, 30.63], [30.71, 30.79], [30.83, 30.87], [30.95, 31.43], [31.83, 31.99], [32.07, 32.15], [32.23, 32.71], [32.79, 32.87], [32.95, 33.43], [33.67, 33.75], [33.87, 33.99], [34.03, 34.07], [34.11, 34.39], [34.47, 34.55], [34.59, 34.63], [34.79, 35.11], [35.19, 35.43], [35.83, 35.91], [35.99, 36.39], [36.55, 36.71], [36.79, 37.27], [37.323, 37.59], [37.67, 37.75], [37.83, 38.35]]}, {"start": 38.44, "title": "Scrol terug in een lang dictaat", "topic": "Teruglezen tijdens het dicteren", "text": "Het venster groeit mee tot tien regels. Scrol omhoog om het begin terug te lezen. Zodra je weer onderaan bent, volgt de tekst je stem vanzelf.", "words": [[38.55, 38.71], [38.79, 39.11], [39.15, 39.35], [39.43, 39.59], [39.67, 39.83], [39.91, 40.07], [40.15, 40.91], [41.11, 41.35], [41.43, 41.83], [41.91, 41.99], [42.03, 42.07], [42.15, 42.47], [42.51, 42.71], [42.75, 42.79], [42.87, 43.39], [43.59, 43.83], [43.91, 43.99], [44.043, 44.15], [44.27, 44.55], [44.59, 45.03], [45.11, 45.35], [45.39, 45.43], [45.51, 45.67], [45.75, 45.83], [45.95, 46.07], [46.15, 46.71]]}, {"start": 46.92, "title": "Druk nog eens om in te voegen", "topic": "Invoegen of annuleren met Esc", "text": "Druk weer op Option en spatie om de tekst in te voegen. Houd je cursor op dezelfde plek. Met Escape of het kruisje annuleer je.", "words": [[47.11, 47.27], [47.35, 47.51], [47.59, 47.75], [47.95, 48.15], [48.19, 48.23], [48.31, 48.79], [48.87, 48.95], [49.03, 49.11], [49.19, 49.35], [49.43, 49.51], [49.55, 49.59], [49.67, 50.19], [50.39, 50.55], [50.59, 50.63], [50.71, 51.03], [51.11, 51.19], [51.31, 51.67], [51.75, 52.19], [52.39, 52.47], [52.55, 53.03], [53.07, 53.11], [53.19, 53.27], [53.35, 53.75], [53.91, 54.31], [54.39, 54.79]]}], "captions": [{"start": 0.55, "end": 2.42, "text": "Causette start in het Engels."}, {"start": 2.4699999999999998, "end": 4.9, "text": "Kies bij App language voor Nederlands."}, {"start": 5.03, "end": 7.5, "text": "Met System volg je de taal van je Mac."}, {"start": 7.59, "end": 10.580000000000002, "text": "Bewaar je sleutel voor de API van OpenAI."}, {"start": 10.71, "end": 14.580000000000002, "text": "Kies Geef toegang en sta Causette\ntoe bij Toegankelijkheid."}, {"start": 14.71, "end": 17.71, "text": "Wil je Causette meteen in de\nmenubalk zien als je inlogt?"}, {"start": 17.71, "end": 19.74, "text": "Zet Start bij inloggen aan."}, {"start": 19.830000000000002, "end": 22.3, "text": "Geef zo nodig toestemming\nin Systeeminstellingen."}, {"start": 22.63, "end": 26.5, "text": "Kies bij Gesproken taal voor\nNederlands en gebruik het live model."}, {"start": 26.63, "end": 30.259999999999998, "text": "Voeg Studio Marijn toe om de\nherkenning van die naam te verbeteren."}, {"start": 30.39, "end": 31.58, "text": "Klik in je bericht."}, {"start": 31.830000000000002, "end": 35.58, "text": "Druk op Option en spatie en sta\nhet gebruik van je microfoon toe."}, {"start": 35.83, "end": 38.49999999999999, "text": "Het streepje links\nbeweegt zodra je praat."}, {"start": 38.55, "end": 41.059999999999995, "text": "Het venster groeit mee tot tien regels."}, {"start": 41.11, "end": 43.54, "text": "Scrol omhoog om het begin terug te lezen."}, {"start": 43.589999999999996, "end": 46.85999999999999, "text": "Zodra je weer onderaan bent,\nvolgt de tekst je stem vanzelf."}, {"start": 47.11, "end": 50.339999999999996, "text": "Druk weer op Option en spatie\nom de tekst in te voegen."}, {"start": 50.39, "end": 52.339999999999996, "text": "Houd je cursor op dezelfde plek."}, {"start": 52.39, "end": 54.94, "text": "Met Escape of het kruisje annuleer je."}]}, {"id": "les-02", "title": "Een audiobestand uitschrijven", "duration": 22.76, "chapters": [{"start": 0, "title": "Open het golfje in de menubalk", "topic": "Gesproken taal kiezen", "text": "Kies de taal waarin je spreekt. Klik in de menubalk op het golfje en kies Schrijf audiobestand uit.", "words": [[0.55, 0.79], [0.83, 0.87], [1.03, 1.27], [1.31, 1.51], [1.55, 1.59], [1.67, 2.39], [2.63, 2.79], [2.87, 2.95], [2.99, 3.03], [3.11, 3.59], [3.63, 3.67], [3.71, 3.75], [3.83, 4.31], [4.39, 4.47], [4.55, 4.79], [5.03, 5.43], [5.51, 6.23], [6.31, 6.91]]}, {"start": 7.04, "title": "Open je opname", "topic": "Bestand openen en sprekers onderscheiden", "text": "Selecteer je opname. Kies of je sprekers wilt onderscheiden en klik op Schrijf uit. Controleer daarna de tekst en pas hem eventueel aan.", "words": [[7.19, 7.59], [7.67, 7.75], [7.83, 8.31], [8.79, 9.03], [9.11, 9.19], [9.23, 9.27], [9.31, 9.75], [9.803, 9.91], [10.07, 10.63], [10.71, 10.95], [11.03, 11.19], [11.27, 11.35], [11.59, 11.99], [12.07, 12.47], [12.87, 13.27], [13.31, 13.51], [13.59, 13.67], [13.75, 14.07], [14.15, 14.31], [14.39, 14.55], [14.59, 14.63], [14.71, 15.11], [15.23, 15.43]]}, {"start": 15.64, "title": "Bewaar de tekst", "topic": "Tekst bewaren en kopiëren", "text": "Klik op Bewaar om een tekstbestand te maken. Met Kopieer zet je het hele transcript op je klembord.", "words": [[15.83, 15.99], [16.07, 16.15], [16.31, 16.79], [16.87, 16.95], [17.03, 17.11], [17.19, 17.67], [17.71, 17.75], [17.83, 18.43], [18.71, 18.79], [18.87, 19.43], [19.51, 19.67], [19.71, 19.75], [19.83, 19.91], [19.99, 20.23], [20.35, 20.71], [20.79, 20.87], [20.91, 20.95], [21.03, 21.83]]}], "captions": [{"start": 0.55, "end": 2.54, "text": "Kies de taal waarin je spreekt."}, {"start": 2.63, "end": 7.0600000000000005, "text": "Klik in de menubalk op het golfje\nen kies Schrijf audiobestand uit."}, {"start": 7.1899999999999995, "end": 8.46, "text": "Selecteer je opname."}, {"start": 8.790000000000001, "end": 12.620000000000001, "text": "Kies of je sprekers wilt\nonderscheiden en klik op Schrijf uit."}, {"start": 12.870000000000001, "end": 15.580000000000002, "text": "Controleer daarna de tekst\nen pas hem eventueel aan."}, {"start": 15.83, "end": 18.58, "text": "Klik op Bewaar om een\ntekstbestand te maken."}, {"start": 18.71, "end": 21.98, "text": "Met Kopieer zet je het hele\ntranscript op je klembord."}]}, {"id": "les-03", "title": "Een vergadering vastleggen", "duration": 31.8, "chapters": [{"start": 0, "title": "Kies of je sprekerlabels wilt", "topic": "Toestemming en sprekerlabels", "text": "Vraag eerst toestemming aan de deelnemers. Kies Neem vergadering op in het menu en zet sprekerherkenning aan.", "words": [[0.55, 0.87], [0.95, 1.27], [1.31, 1.83], [1.87, 1.91], [1.95, 1.99], [2.07, 2.79], [3.35, 3.67], [3.91, 4.15], [4.23, 4.71], [4.79, 4.95], [4.99, 5.03], [5.07, 5.11], [5.19, 5.51], [5.67, 5.83], [5.91, 6.15], [6.19, 7.03], [7.15, 7.35]]}, {"start": 7.6, "title": "Stop met het vierkantje", "topic": "Opname stoppen", "text": "Geef toegang tot je microfoon en systeemaudio. Gebruik een koptelefoon tegen echo. Stop de opname na de vergadering.", "words": [[7.83, 8.07], [8.11, 8.47], [8.55, 8.63], [8.67, 8.71], [8.87, 9.27], [9.35, 9.43], [9.51, 10.47], [10.87, 11.19], [11.27, 11.35], [11.43, 11.99], [12.07, 12.31], [12.39, 13.07], [13.35, 13.59], [13.63, 13.67], [13.75, 14.23], [14.31, 14.47], [14.51, 14.55], [14.63, 15.27]]}, {"start": 15.52, "title": "Controleer wie wat zei", "topic": "Tijdcodes en namen", "text": "Na het stoppen gaat het geluid naar OpenAI. De letters geven de sprekers aan. Bij lange opnames kunnen die per deel verschillen. Vervang ze zo nodig door namen.", "words": [[15.75, 15.91], [15.95, 15.99], [16.07, 16.39], [16.47, 16.63], [16.67, 16.71], [16.79, 17.03], [17.11, 17.19], [17.27, 18.07], [18.47, 18.55], [18.75, 18.95], [19.03, 19.19], [19.23, 19.27], [19.35, 19.83], [19.95, 20.15], [20.55, 20.63], [20.71, 20.87], [20.95, 21.43], [21.51, 21.67], [21.75, 21.83], [21.91, 21.99], [22.07, 22.23], [22.35, 22.79], [23.19, 23.51], [23.55, 23.59], [23.67, 23.75], [23.83, 24.07], [24.15, 24.23], [24.31, 24.71]]}, {"start": 24.92, "title": "Bewaar het verslag", "topic": "Verslag bewaren", "text": "Klik op Bewaar en kies de bestemming. Onder Transcripts kun je de oorspronkelijke tekst opnieuw openen.", "words": [[25.11, 25.27], [25.35, 25.43], [25.51, 25.99], [26.15, 26.23], [26.31, 26.47], [26.51, 26.55], [26.67, 27.11], [27.51, 27.67], [27.75, 28.47], [28.55, 28.63], [28.67, 28.71], [28.75, 28.79], [28.83, 29.43], [29.51, 29.75], [29.83, 30.15], [30.23, 30.87]]}], "captions": [{"start": 0.55, "end": 2.94, "text": "Vraag eerst toestemming\naan de deelnemers."}, {"start": 3.3499999999999996, "end": 7.5, "text": "Kies Neem vergadering op in het\nmenu en zet sprekerherkenning aan."}, {"start": 7.83, "end": 10.620000000000001, "text": "Geef toegang tot je\nmicrofoon en systeemaudio."}, {"start": 10.870000000000001, "end": 13.22, "text": "Gebruik een koptelefoon tegen echo."}, {"start": 13.350000000000001, "end": 15.420000000000002, "text": "Stop de opname na de vergadering."}, {"start": 15.75, "end": 18.22, "text": "Na het stoppen gaat het\ngeluid naar OpenAI."}, {"start": 18.470000000000002, "end": 20.3, "text": "De letters geven de sprekers aan."}, {"start": 20.55, "end": 22.939999999999998, "text": "Bij lange opnames kunnen\ndie per deel verschillen."}, {"start": 23.19, "end": 24.86, "text": "Vervang ze zo nodig door namen."}, {"start": 25.11, "end": 27.259999999999998, "text": "Klik op Bewaar en kies de bestemming."}, {"start": 27.51, "end": 31.02, "text": "Onder Transcripts kun je de\noorspronkelijke tekst opnieuw openen."}]}, {"id": "les-04", "title": "Je transcripts terugvinden", "duration": 59.48, "chapters": [{"start": 0, "title": "Transcripts → Alle transcripts…", "topic": "Recente transcripts", "text": "Klik op het golfje in de menubalk en open Transcripts. Je ziet de eerste woorden van je drie meest recente teksten. Klik op een tekst om hem te openen.", "words": [[0.55, 0.79], [0.83, 0.87], [0.95, 1.03], [1.07, 1.43], [1.47, 1.51], [1.55, 1.59], [1.67, 2.23], [2.31, 2.47], [2.63, 2.95], [3.03, 3.83], [4.31, 4.39], [4.43, 4.55], [4.63, 4.71], [4.79, 5.03], [5.11, 5.35], [5.43, 5.51], [5.59, 5.67], [5.75, 5.91], [5.99, 6.23], [6.43, 6.67], [6.71, 7.19], [7.67, 7.83], [7.91, 7.99], [8.03, 8.07], [8.15, 8.39], [8.47, 8.55], [8.63, 8.71], [8.75, 8.79], [8.87, 9.27]]}, {"start": 9.52, "title": "Open de bibliotheek met Alle transcripts…", "topic": "Alle transcripts bekijken", "text": "Kies Alle transcripts om verder terug te kijken. Links staan de nieuwste teksten bovenaan. Klik op een regel om rechts het hele transcript te lezen.", "words": [[9.75, 9.99], [10.23, 10.47], [10.63, 11.19], [11.27, 11.43], [11.51, 11.75], [11.79, 11.91], [11.99, 12.07], [12.11, 12.75], [13.03, 13.35], [13.43, 13.59], [13.67, 13.75], [13.79, 14.07], [14.15, 14.47], [14.55, 15.35], [15.59, 15.75], [15.83, 15.91], [15.95, 15.99], [16.07, 16.47], [16.55, 16.71], [16.79, 17.11], [17.19, 17.27], [17.35, 17.51], [17.59, 17.99], [18.03, 18.07], [18.15, 18.75]]}, {"start": 18.88, "title": "Zoek met Command F en filter op bron", "topic": "Zoeken met ⌘F en filteren", "text": "Druk op Command F en zoek bijvoorbeeld naar kleurstalen. De eerste treffer licht op. Met het filter naast het zoekveld kies je een dictaat, vergadering of audiobestand.", "words": [[19.03, 19.19], [19.27, 19.35], [19.51, 19.83], [19.99, 20.31], [20.39, 20.55], [20.63, 20.79], [20.87, 21.19], [21.27, 21.51], [21.83, 22.75], [22.95, 23.03], [23.11, 23.35], [23.43, 23.75], [23.87, 23.99], [24.07, 24.31], [24.87, 24.95], [25.03, 25.11], [25.19, 25.51], [25.59, 25.83], [25.91, 25.99], [26.11, 26.55], [26.63, 26.79], [26.83, 26.87], [26.91, 26.95], [27.07, 27.67], [27.75, 28.39], [28.51, 28.63], [28.71, 29.75]]}, {"start": 29.88, "title": "Kopieer of bewaar het hele transcript", "topic": "Kopiëren en exporteren", "text": "Klik op Kopieer voor de hele tekst. Met de pijl ernaast bewaar je een tekstbestand.", "words": [[29.99, 30.15], [30.23, 30.31], [30.39, 30.95], [31.03, 31.11], [31.19, 31.23], [31.27, 31.51], [31.59, 32.23], [32.47, 32.63], [32.67, 32.71], [32.79, 32.95], [33.11, 33.51], [33.59, 33.91], [33.99, 34.07], [34.11, 34.15], [34.23, 35.15]]}, {"start": 35.28, "title": "Dubbelklik om een kopie te bewerken", "topic": "Een kopie bewerken", "text": "Dubbelklik in de lijst om een bewerkbare kopie te openen. Pas bijvoorbeeld de namen van de sprekers aan. Het origineel blijft in de bibliotheek staan.", "words": [[35.43, 35.91], [35.99, 36.07], [36.11, 36.15], [36.23, 36.55], [36.59, 36.63], [36.71, 36.79], [36.87, 37.43], [37.51, 37.75], [37.83, 37.91], [38.03, 38.51], [38.71, 38.87], [38.95, 39.35], [39.43, 39.51], [39.63, 39.83], [39.87, 39.91], [39.95, 39.99], [40.07, 40.55], [40.67, 40.99], [41.19, 41.35], [41.43, 41.83], [41.91, 42.15], [42.19, 42.23], [42.31, 42.35], [42.39, 42.87], [42.95, 43.51]]}, {"start": 43.64, "title": "Verwijder met de prullenmand", "topic": "Een transcript verwijderen", "text": "Een tekst niet meer nodig? Klik op de prullenmand en bevestig dat je het transcript wilt verwijderen.", "words": [[43.75, 43.83], [43.91, 44.15], [44.177, 44.23], [44.31, 44.39], [44.51, 45.07], [45.27, 45.43], [45.47, 45.51], [45.55, 45.59], [45.67, 46.23], [46.31, 46.39], [46.47, 46.95], [47.03, 47.11], [47.15, 47.19], [47.23, 47.27], [47.39, 47.75], [47.79, 47.91], [47.99, 48.71]]}, {"start": 48.84, "title": "Bewaar transcripts op deze Mac", "topic": "Lokale opslag uitschakelen", "text": "Causette bewaart standaard de tekst op je Mac, zonder audio. Zet deze optie uit om nieuwe teksten buiten de bibliotheek te houden. Eerdere teksten blijven bewaard.", "words": [[48.95, 49.35], [49.43, 49.75], [49.91, 50.23], [50.31, 50.39], [50.47, 50.63], [50.67, 50.71], [50.79, 50.87], [50.99, 51.35], [51.43, 51.67], [51.75, 52.23], [52.63, 52.79], [52.83, 53.03], [53.11, 53.35], [53.43, 53.75], [53.83, 53.99], [54.07, 54.23], [54.31, 54.71], [54.75, 55.03], [55.07, 55.11], [55.19, 55.67], [55.75, 55.83], [55.937, 56.39], [56.63, 56.95], [57.03, 57.35], [57.51, 57.83], [57.91, 58.55]]}], "captions": [{"start": 0.55, "end": 3.98, "text": "Klik op het golfje in de\nmenubalk en open Transcripts."}, {"start": 4.31, "end": 7.34, "text": "Je ziet de eerste woorden van\nje drie meest recente teksten."}, {"start": 7.67, "end": 9.420000000000002, "text": "Klik op een tekst om hem te openen."}, {"start": 9.75, "end": 12.9, "text": "Kies Alle transcripts om\nverder terug te kijken."}, {"start": 13.030000000000001, "end": 15.500000000000002, "text": "Links staan de nieuwste teksten bovenaan."}, {"start": 15.59, "end": 18.9, "text": "Klik op een regel om rechts\nhet hele transcript te lezen."}, {"start": 19.03, "end": 22.9, "text": "Druk op Command F en zoek\nbijvoorbeeld naar kleurstalen."}, {"start": 22.95, "end": 24.46, "text": "De eerste treffer licht op."}, {"start": 24.87, "end": 29.9, "text": "Met het filter naast het zoekveld kies je\neen dictaat, vergadering of audiobestand."}, {"start": 29.990000000000002, "end": 32.379999999999995, "text": "Klik op Kopieer voor de hele tekst."}, {"start": 32.47, "end": 35.3, "text": "Met de pijl ernaast bewaar\nje een tekstbestand."}, {"start": 35.43, "end": 38.66, "text": "Dubbelklik in de lijst om een\nbewerkbare kopie te openen."}, {"start": 38.709999999999994, "end": 41.13999999999999, "text": "Pas bijvoorbeeld de namen\nvan de sprekers aan."}, {"start": 41.19, "end": 43.66, "text": "Het origineel blijft in\nde bibliotheek staan."}, {"start": 43.75, "end": 45.22, "text": "Een tekst niet meer nodig?"}, {"start": 45.269999999999996, "end": 48.85999999999999, "text": "Klik op de prullenmand en bevestig dat\nje het transcript wilt verwijderen."}, {"start": 48.949999999999996, "end": 52.379999999999995, "text": "Causette bewaart standaard de\ntekst op je Mac, zonder audio."}, {"start": 52.629999999999995, "end": 56.54, "text": "Zet deze optie uit om nieuwe teksten\nbuiten de bibliotheek te houden."}, {"start": 56.629999999999995, "end": 58.699999999999996, "text": "Eerdere teksten blijven bewaard."}]}]
 const get=id=>document.getElementById(id)
 const nav=document.querySelector('nav')
+const menu=document.querySelector('select')
+const transcript=get('transcript')
+const follow=get('follow')
+const chapters=get('chapters')
 // Use the release page for local files and when GitHub limits requests.
 async function linkLatestApp(){
  const link=get('app-download')
@@ -47,45 +318,506 @@ async function linkLatestApp(){
  }catch{/* Keep the release page as the fallback. */}
 }
 linkLatestApp()
-const timestamp=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
-function row(element,key,text){
- const node=document.createElement(element),label=document.createElement('span')
- label.textContent=key
- node.append(label,document.createTextNode(text))
- return node
+
+function timestamp(seconds) {
+  const t = Math.floor(seconds)
+  return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0')
 }
-lessons.forEach((lesson,i)=>{
- const link=row('a',String(i+1).padStart(2,'0'),lesson.title)
- link.href='#'+lesson.id
- nav.append(link)
+function element(tag, className = '', text = '') {
+  const node = document.createElement(tag)
+  node.className = className
+  node.textContent = text
+  return node
+}
+function lastStarted(items, time) {
+  let lo = 0, hi = items.length
+  while (lo < hi) {
+    const mid = (lo + hi) >>> 1
+    if (items[mid].start <= time) lo = mid + 1
+    else hi = mid
+  }
+  return lo - 1
+}
+
+// Only scroll the requested panel. The page and video stay in place.
+function reveal(panel, target, immediate) {
+  if (!target || !panel.clientHeight || panel.scrollHeight <= panel.clientHeight) return
+  const box = panel.getBoundingClientRect()
+  const rect = target.getBoundingClientRect()
+  const margin = Math.min(24, box.height / 6)
+  if (rect.top >= box.top + margin && rect.bottom <= box.bottom - margin) return
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+  panel.scrollTo({
+    top: panel.scrollTop + rect.top - box.top - (box.height - rect.height) * 0.43,
+    behavior: immediate || reduced ? 'instant' : 'smooth'
+  })
+}
+
+get('total').textContent = timestamp(Math.round(lessons.reduce((sum, item) => sum + item.duration, 0)))
+lessons.forEach((lesson, i) => {
+  const link = element('a')
+  link.href = '#' + lesson.id
+  const number = element('span', 'number', String(i + 1).padStart(2, '0'))
+  number.setAttribute('aria-hidden', 'true')
+  const label = lesson.title.startsWith('Overzicht · ') ? 'Overzicht' : lesson.title
+  link.append(number, element('span', '', label), element('time', '', timestamp(Math.round(lesson.duration))))
+  nav.append(link)
+  menu.add(new Option((i + 1) + '. ' + label + '  ·  ' + timestamp(Math.round(lesson.duration)), lesson.id))
 })
-function change(){
- const lesson=lessons.find(x=>x.id===location.hash.slice(1))||lessons[0]
- for(const a of nav.children){if(a.hash==='#'+lesson.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')}
- document.querySelector('video')?.pause()
- const v=document.createElement('video')
- v.controls=true
- v.playsInline=true
- v.preload='auto'
- v.src=lesson.id+'.mp4'
- get('player').replaceChildren(v)
- const track=v.addTextTrack('captions','Nederlands','nl')
- for(const c of lesson.captions)track.addCue(new VTTCue(c.start,c.end,c.text))
- track.mode='hidden'
- get('title').textContent=lesson.title
- get('download').href=v.src
- get('subtitles').href=lesson.id+'.srt'
- get('chapters').replaceChildren()
- for(const c of lesson.chapters){
-   const b=row('button',timestamp(c.start),c.title)
-   b.onclick=()=>{v.currentTime=c.start;v.play().catch(err=>{if(err.name!=='AbortError')console.warn(err.name)})}
-   get('chapters').append(b)
- }
- const key='video:'+document.title+':'+lesson.id
- v.onloadedmetadata=()=>{try{const pos=Number(localStorage.getItem(key));if(pos>1&&pos<v.duration-2)v.currentTime=pos}catch{}}
- v.onpause=()=>{try{localStorage.setItem(key,String(v.ended?0:v.currentTime))}catch{}}
+menu.onchange = () => { location.hash = menu.value }
+
+const segmenter = new Intl.Segmenter('nl', {granularity: 'sentence'})
+// Preserve original token boundaries so matching on normalized text still seeks to the recording.
+function normalize(text) {
+  return text.toLowerCase().normalize('NFD').replace(/\p{M}|['’]/gu, '')
+    .replace(/[\s.,!?;:…"“”()-]+/gu, ' ').trim()
 }
-window.addEventListener('hashchange',change)
+function indexText(text) {
+  const tokens = []
+  let key = ''
+  for (const match of text.matchAll(/\S+/gu)) {
+    const part = normalize(match[0])
+    if (key && part) key += ' '
+    tokens.push({start: match.index, end: match.index + match[0].length, offset: key.length})
+    key += part
+  }
+  return {text, tokens, key}
+}
+const library = lessons.map(lesson => ({
+  lesson, title: indexText(lesson.title),
+  steps: lesson.chapters.map(step => ({step, heading: indexText(step.title), topic: indexText(step.topic), speech: indexText(step.text)}))
+}))
+function matchText(entry, term) {
+  const offset = entry.key.indexOf(term)
+  if (offset < 0) return null
+  const i = entry.tokens.findLastIndex(token => token.offset <= offset)
+  const j = entry.tokens.findLastIndex(token => token.offset < offset + term.length)
+  // Prefer one complete sentence over a fragment of the preceding or following one.
+  const start = entry.tokens[i].start, end = entry.tokens[j].end
+  const segments = segmenter.segment(entry.text)
+  const from = segments.containing(start).index
+  const final = segments.containing(end - 1)
+  const until = final.index + final.segment.trimEnd().length
+  const left = Math.max(from, entry.tokens[Math.max(0, i - 12)].start)
+  const right = Math.min(until, entry.tokens[Math.min(entry.tokens.length - 1, j + 12)].end)
+  const snippet = element('span')
+  snippet.append(
+    (left > from ? '… ' : '') + entry.text.slice(left, start),
+    element('mark', '', entry.text.slice(start, end)),
+    entry.text.slice(end, right) + (right < until ? ' …' : '')
+  )
+  return {i, snippet}
+}
+const dialog = get('search'), query = get('query'), hits = get('hits')
+let selected = -1
+function selectHit(index) {
+  hits.children[selected]?.setAttribute('aria-selected', 'false')
+  selected = index
+  const hit = hits.children[index]
+  if (!hit) return query.removeAttribute('aria-activedescendant')
+  hit.setAttribute('aria-selected', 'true')
+  query.setAttribute('aria-activedescendant', hit.id)
+  reveal(hits, hit, true)
+}
+// Only resolve known lessons and numeric seconds. A pasted URL never navigates away.
+function destination(fragment) {
+  const match = /^#([^?]+)(?:\?t=(\d+(?:\.\d+)?))?$/.exec(fragment)
+  if (!match) return null
+  const lesson = lessons.find(item => item.id === match[1])
+  if (!lesson) return null
+  const seconds = Number(match[2])
+  return {lesson, seconds: seconds >= 0 && seconds < lesson.duration ? seconds : null}
+}
+function fragment(lesson, seconds) {
+  return '#' + lesson.id + '?t=' + Number(seconds.toFixed(3))
+}
+function openPanel(panel) {
+  const video = document.querySelector('video')
+  const resume = !video.paused
+  video.pause()
+  panel.returnValue = ''
+  panel.showModal()
+  panel.addEventListener('close', () => {
+    if (resume && panel.returnValue !== 'navigate' && video.isConnected) video.play().catch(() => {})
+  }, {once: true})
+}
+for (const panel of document.querySelectorAll('dialog')) {
+  panel.querySelector('.close').onclick = () => panel.close()
+  panel.onclick = event => {
+    if (event.target !== panel) return
+    const box = panel.getBoundingClientRect()
+    if (event.clientX < box.left || event.clientX > box.right ||
+        event.clientY < box.top || event.clientY > box.bottom) panel.close()
+  }
+}
+function visit(panel, lesson, seconds) {
+  panel.close('navigate')
+  const hash = fragment(lesson, seconds)
+  if (location.hash !== hash) location.hash = hash
+  // Seek inside the click gesture so playback works on mobile too.
+  handledHash = location.hash
+  if (activeLesson !== lesson.id) change()
+  playResult(seconds)
+}
+
+const contents = get('contents')
+const catalog = get('catalog')
+const stepCount = lessons.reduce((count, lesson) => count + lesson.chapters.length, 0)
+get('stats').textContent = [
+  lessons.length === 1 ? '1 les' : lessons.length + ' lessen',
+  stepCount === 1 ? '1 hoofdstuk' : stepCount + ' hoofdstukken',
+  get('total').textContent
+].join('  ·  ')
+function catalogLink(lesson, seconds, className) {
+  const link = element('a', className)
+  link.href = fragment(lesson, seconds)
+  link.onclick = event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return
+    event.preventDefault()
+    visit(contents, lesson, seconds)
+  }
+  return link
+}
+lessons.forEach((lesson, i) => {
+  const section = element('section')
+  const heading = element('h3')
+  const link = catalogLink(lesson, 0, 'course')
+  link.append(element('span', 'number', String(i + 1).padStart(2, '0')),
+    element('span', '', lesson.title.replace(/^Overzicht · /, '')),
+    element('time', '', timestamp(Math.round(lesson.duration))))
+  heading.append(link)
+  const list = element('div', 'topics')
+  for (const step of lesson.chapters) {
+    const topic = catalogLink(lesson, step.start, 'topic')
+    topic.append(element('time', '', timestamp(step.start)), element('span', '', step.topic))
+    list.append(topic)
+  }
+  section.append(heading, list)
+  catalog.append(section)
+})
+get('browse').onclick = () => {
+  const i = lessons.findIndex(lesson => lesson.id === activeLesson)
+  const current = Math.max(0, lastStarted(lessons[i].chapters, document.querySelector('video').currentTime))
+  for (const node of catalog.querySelectorAll('[aria-current]')) node.removeAttribute('aria-current')
+  const section = catalog.children[i]
+  section.querySelector('.course').setAttribute('aria-current', 'page')
+  section.querySelectorAll('.topic')[current].setAttribute('aria-current', 'step')
+  openPanel(contents)
+  catalog.scrollTop = 0
+}
+
+const permalink = get('permalink')
+get('share').onclick = () => {
+  openPanel(get('sharing'))
+  const video = document.querySelector('video')
+  const lesson = lessons.find(item => item.id === activeLesson)
+  const seconds = Math.min(video.currentTime, lesson.duration - .001)
+  const step = lesson.chapters[Math.max(0, lastStarted(lesson.chapters, seconds))]
+  const code = fragment(lesson, seconds)
+  const local = location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)
+  get('moment').textContent = lesson.title
+  get('where').replaceChildren(element('time', '', timestamp(seconds)), element('span', '', step.topic))
+  permalink.value = local ? code : location.origin + location.pathname + code
+  get('share-note').textContent = local
+    ? 'Deel deze tijdcode met iemand die de lessen ook heeft. Plak de code in Zoeken en druk op Enter.'
+    : 'De link opent deze les op het gekozen moment.'
+  get('copy-status').textContent = ''
+}
+permalink.onclick = () => permalink.select()
+get('copy').onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(permalink.value)
+    get('copy-status').textContent = 'Gekopieerd'
+  } catch {
+    permalink.focus()
+    permalink.select()
+    get('copy-status').textContent = 'Kopieer de geselecteerde tekst via het menu van je browser.'
+  }
+}
+
+function renderHits() {
+  const term = normalize(query.value)
+  hits.replaceChildren()
+  function add(lesson, seconds, snippet) {
+    const row = element('div', 'hit')
+    row.id = 'hit-' + hits.childElementCount
+    row.setAttribute('role', 'option')
+    row.setAttribute('aria-selected', 'false')
+    row.append(element('strong', '', lesson.title), element('time', '', timestamp(seconds)))
+    if (snippet) row.append(snippet)
+    row.onclick = () => visit(dialog, lesson, seconds)
+    hits.append(row)
+  }
+  const pasted = destination(query.value.trim().replace(/^https?:\/\/[^#]+/, ''))
+  if (pasted && pasted.seconds !== null) {
+    const {lesson, seconds} = pasted
+    const step = lesson.chapters[Math.max(0, lastStarted(lesson.chapters, seconds))]
+    add(lesson, seconds, element('span', '', step.topic))
+  } else for (const {lesson, title, steps} of library) {
+    if (!term) {
+      if (!query.value.trim()) add(lesson, 0)
+      continue
+    }
+    const before = hits.childElementCount
+    for (const {step, speech, heading, topic} of steps) {
+      const match = matchText(speech, term)
+      const result = match || matchText(heading, term) || matchText(topic, term)
+      if (result) add(lesson, match ? step.words[match.i]?.[0] ?? step.start : step.start, result.snippet)
+    }
+    if (hits.childElementCount === before && title.key.includes(term)) add(lesson, 0)
+  }
+  const count = hits.childElementCount
+  get('summary').textContent = !query.value.trim() ? 'Alle lessen'
+    : !count ? 'Geen resultaten. Probeer een ander woord.'
+    : count === 1 ? '1 resultaat' : count + ' resultaten'
+  hits.scrollTop = 0
+  selectHit(count ? 0 : -1)
+}
+get('find').onclick = () => {
+  openPanel(dialog)
+  query.focus()
+  query.select()
+  renderHits()
+}
+document.addEventListener('keydown', event => {
+  if (document.querySelector('dialog[open]') || event.isComposing || event.altKey || event.metaKey || event.ctrlKey) return
+  if (event.key === '/') {
+    event.preventDefault()
+    get('find').click()
+  }
+})
+query.oninput = renderHits
+query.onkeydown = event => {
+  if (event.isComposing || !hits.childElementCount) return
+  if (event.key === 'Enter') {
+    event.preventDefault()
+    hits.children[selected].click()
+  } else if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+    event.preventDefault()
+    const n = hits.childElementCount
+    selectHit((selected + (event.key === 'ArrowDown' ? 1 : -1) + n) % n)
+  }
+}
+
+let activeLesson, handledHash, playResult, closeLesson = () => {}
+function change() {
+  closeLesson()
+  handledHash = location.hash
+  const {lesson, seconds} = destination(handledHash) || {lesson: lessons[0], seconds: null}
+  const number = lessons.indexOf(lesson)
+  const controller = new AbortController()
+  const {signal} = controller
+  const video = element('video')
+  const storageKey = 'video:' + document.title + ':' + lesson.id
+  let animation = 0, currentChapter = -1, currentWord = -1, restored = false
+  let currentSentence
+  let following = true
+  const words = []
+  const lines = []
+
+  function save() {
+    if (!restored) return
+    try { localStorage.setItem(storageKey, String(video.ended ? 0 : video.currentTime)) } catch {}
+  }
+  closeLesson = () => {
+    save()
+    controller.abort()
+    cancelAnimationFrame(animation)
+    video.pause()
+    video.removeAttribute('src')
+    video.load()
+  }
+
+  activeLesson = menu.value = lesson.id
+  for (const [i, link] of Array.from(nav.children).entries()) {
+    if (i === number) link.setAttribute('aria-current', 'page')
+    else link.removeAttribute('aria-current')
+    link.firstChild.textContent = String(i + 1).padStart(2, '0')
+  }
+  nav.children[number].firstChild.innerHTML = '<svg viewBox="0 0 24 24"><path d="M6 4v16l14-8z"/></svg>'
+  reveal(nav, nav.children[number], true)
+  get('title').textContent = lesson.title.replace(/^Overzicht · /, '')
+  get('download').href = lesson.id + '.mp4'
+  get('subtitles').href = lesson.id + '.srt'
+  get('text-file').href = lesson.id + '.txt'
+  video.controls = true
+  video.playsInline = true
+  video.preload = 'auto'
+  video.setAttribute('aria-label', lesson.title)
+  get('player').replaceChildren(video)
+  const track = video.addTextTrack('captions', 'Nederlands', 'nl')
+  for (const c of lesson.captions) track.addCue(new VTTCue(c.start, c.end, c.text))
+  track.mode = 'disabled'
+
+  function jump(seconds) {
+    // A user seek takes precedence over a saved position, even before metadata loads.
+    restored = true
+    video.currentTime = seconds
+    video.play().catch(error => { if (error.name !== 'AbortError') console.warn(error.name) })
+  }
+  playResult = seconds => {
+    setFollowing(true)
+    jump(seconds)
+    video.focus({preventScroll: true})
+    video.scrollIntoView({block: 'nearest'})
+  }
+  function readingPosition() {
+    const previous = words[lastStarted(words, video.currentTime)]
+    if (previous && lines[currentChapter]?.contains(previous.node)) return previous.node
+    return lines[currentChapter]?.querySelector('.jump')
+  }
+  function setFollowing(on) {
+    following = on
+    follow.setAttribute('aria-checked', String(on))
+    if (on) reveal(transcript, readingPosition(), true)
+  }
+  chapters.replaceChildren()
+  transcript.replaceChildren()
+  transcript.scrollTop = chapters.scrollTop = 0
+  follow.setAttribute('aria-checked', 'true')
+
+  lesson.chapters.forEach((step, index) => {
+    const chapter = element('button', 'chapter')
+    chapter.append(element('time', '', timestamp(step.start)), element('span', '', step.title))
+    chapter.onclick = () => {
+      jump(step.start)
+      if (video.getBoundingClientRect().top < 0 && matchMedia('(max-width: 900px)').matches) {
+        video.scrollIntoView({block: 'start'})
+      }
+    }
+    chapters.append(chapter)
+
+    const line = element('div', 'line')
+    const stamp = element('button', 'jump', timestamp(step.start))
+    stamp.setAttribute('aria-label', 'Naar ' + step.title + ' op ' + stamp.textContent)
+    stamp.onclick = () => jump(step.start)
+    const paragraph = element('p')
+    if (!step.words.length) paragraph.textContent = step.text
+    else {
+      let i = 0
+      for (const {segment} of segmenter.segment(step.text)) {
+        const sentence = element('span', 'sentence')
+        const content = segment.trimEnd()
+        for (const part of content.split(/(\s+)/u)) {
+          if (!part.trim()) { sentence.append(part); continue }
+          const [start, end] = step.words[i++]
+          const node = element('span', 'word', part)
+          node.dataset.index = words.length
+          node.setAttribute('role', 'button')
+          node.tabIndex = i === 1 ? 0 : -1
+          sentence.append(node)
+          words.push({start, end, node, sentence})
+        }
+        paragraph.append(sentence, segment.slice(content.length))
+      }
+    }
+    line.append(stamp, paragraph)
+    lines.push(line)
+    transcript.append(line)
+  })
+
+  follow.onclick = () => setFollowing(!following)
+  transcript.onclick = event => {
+    const node = event.target.closest('.word')
+    if (!node || !getSelection().isCollapsed) return
+    jump(words[node.dataset.index].start)
+  }
+  transcript.onkeydown = event => {
+    const i = Number(event.target.dataset.index)
+    if (['PageUp', 'PageDown', 'Home', 'End', 'ArrowUp', 'ArrowDown'].includes(event.key)) setFollowing(false)
+    if (!Number.isInteger(i)) return
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault()
+      jump(words[i].start)
+    } else if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault()
+      const next = words[i + (event.key === 'ArrowLeft' ? -1 : 1)]
+      if (next) {
+        setFollowing(false)
+        next.node.focus({preventScroll: true})
+        reveal(transcript, next.node, true)
+      }
+    }
+  }
+
+  // User-initiated scrolling pauses following, without mistaking our own scrolling for input.
+  function manual() {
+    if (following && transcript.scrollHeight > transcript.clientHeight) {
+      transcript.scrollTo({top: transcript.scrollTop, behavior: 'instant'})
+      setFollowing(false)
+    }
+  }
+  transcript.addEventListener('wheel', event => { if (event.deltaY) manual() }, {passive: true, signal})
+  transcript.addEventListener('touchmove', manual, {passive: true, signal})
+  transcript.onpointerdown = event => {
+    if (event.clientX - transcript.getBoundingClientRect().left >= transcript.clientWidth) manual()
+  }
+
+  function sync(force = false) {
+    const t = video.currentTime
+    const chapter = Math.max(0, lastStarted(lesson.chapters, t))
+    if (chapter !== currentChapter) {
+      lines[currentChapter]?.classList.remove('current')
+      chapters.children[currentChapter]?.removeAttribute('aria-current')
+      currentChapter = chapter
+      lines[chapter].classList.add('current')
+      chapters.children[chapter].setAttribute('aria-current', 'step')
+      get('position').textContent = (chapter + 1) + ' / ' + lines.length
+      reveal(chapters, chapters.children[chapter], force)
+      if (following && !words.length) reveal(transcript, lines[chapter], force)
+    }
+    const candidate = lastStarted(words, t)
+    const word = words[candidate]
+    // Bridge tiny gaps between words without lighting a word early or filling longer pauses.
+    const next = words[candidate + 1]
+    const active = word && (t < word.end || next && next.start - word.end <= 0.12) ? candidate : -1
+    // Keep the sentence steady during pauses between its words.
+    const sentence = word && (active >= 0 || next?.sentence === word.sentence) ? word.sentence : null
+    if (currentSentence !== sentence) {
+      currentSentence?.classList.remove('reading-now')
+      currentSentence = sentence
+      sentence?.classList.add('reading-now')
+    }
+    if (active !== currentWord || force) {
+      words[currentWord]?.node.classList.remove('spoken')
+      currentWord = active
+      words[active]?.node.classList.add('spoken')
+      if (following && (active >= 0 || force)) {
+        reveal(transcript, words[active]?.node || readingPosition(), force)
+      }
+    }
+  }
+  function tick() {
+    sync()
+    if (!video.paused && !video.ended) animation = requestAnimationFrame(tick)
+  }
+  video.addEventListener('loadedmetadata', () => {
+    if (!restored) {
+      if (seconds !== null) video.currentTime = seconds
+      else {
+        try {
+          const pos = Number(localStorage.getItem(storageKey))
+          if (pos > 1 && pos < video.duration - 2) video.currentTime = pos
+        } catch {}
+      }
+      restored = true
+    }
+    sync(true)
+  }, {signal})
+  video.addEventListener('playing', () => { cancelAnimationFrame(animation); tick() }, {signal})
+  video.addEventListener('pause', () => { cancelAnimationFrame(animation); sync(); save() }, {signal})
+  video.addEventListener('ended', () => { sync(); save() }, {signal})
+  video.addEventListener('timeupdate', () => sync(), {signal})
+  for (const event of ['seeking','seeked']) video.addEventListener(event, () => sync(true), {signal})
+  window.addEventListener('resize', () => sync(true), {signal})
+  window.addEventListener('pagehide', save, {signal})
+  video.src = lesson.id + '.mp4'
+  sync(true)
+}
+window.addEventListener('hashchange', () => {
+  if (handledHash !== location.hash) change()
+})
 change()
 </script>
+</body>
 </html>
