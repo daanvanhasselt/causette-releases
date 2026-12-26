@@ -1,0 +1,77 @@
+1
+00:00:00,550 --> 00:00:03,660
+Klik op het golfje en
+kies Gebruik en kosten.
+
+2
+00:00:03,990 --> 00:00:05,980
+Kies de laatste dertig dagen.
+
+3
+00:00:06,070 --> 00:00:08,510
+Met de filters ernaast
+beperk je het overzicht
+
+4
+00:00:08,510 --> 00:00:11,420
+tot één activiteit, model of status.
+
+5
+00:00:11,510 --> 00:00:14,420
+Onder het subtotaal zie je
+welk bedrag is geschat.
+
+6
+00:00:14,470 --> 00:00:16,900
+Klik op Specificatie voor de verdeling.
+
+7
+00:00:16,950 --> 00:00:19,100
+Onbekende kosten tellen niet mee.
+
+8
+00:00:19,190 --> 00:00:21,420
+Controleer je factuur bij OpenAI.
+
+9
+00:00:21,670 --> 00:00:23,460
+Klik op een balk in de grafiek.
+
+10
+00:00:23,510 --> 00:00:25,660
+Je ziet nu de aanvragen van die dag.
+
+11
+00:00:25,910 --> 00:00:28,540
+Open een aanvraag om de
+berekening te bekijken.
+
+12
+00:00:28,630 --> 00:00:30,820
+Hier zie je een minuut live dictaat.
+
+13
+00:00:30,870 --> 00:00:33,340
+De schatting gebruikt
+de lokaal gemeten duur.
+
+14
+00:00:33,510 --> 00:00:36,060
+Bij sprekerherkenning telt
+het aantal tokens mee.
+
+15
+00:00:36,310 --> 00:00:39,100
+Ga terug naar het overzicht
+en klik op Exporteer.
+
+16
+00:00:39,350 --> 00:00:41,750
+Kies een bestand voor je
+spreadsheet of bewaar de
+
+17
+00:00:41,750 --> 00:00:45,340
+volledige selectie als één
+rapport in het formaat JSON.
+

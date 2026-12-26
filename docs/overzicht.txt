@@ -1,15 +1,21 @@
-Met Causette dicteer je in je favoriete apps. Kies bij App language voor Nederlands, bewaar je sleutel en geef toegang voor tekstinvoer.
+Met Causette dicteer je in je favoriete apps. Kies je taal en weergave, bewaar je sleutel en geef toegang voor tekstinvoer.
 
-Start automatisch bij het inloggen. Kies je sneltoets, dicteermodel en gesproken taal. Voeg namen toe aan je woordenlijst.
+Start bij het inloggen. Kies je dicteermodel en gesproken taal. Voeg namen toe aan je woordenlijst.
 
-Druk op Option en spatie en begin te praten. Het golfje beweegt mee met je stem.
+Onder Sneltoetsen kun je combinaties opnemen, wissen en herstellen.
 
-Bij lange teksten scrolt het venster mee. Scrol omhoog om terug te lezen. Druk opnieuw om in te voegen of annuleer met Escape.
+Druk op Option en spatie. Het golfje beweegt met je stem. Corrigeer de tekst terwijl je spreekt.
 
-Via het menu schrijf je ook audiobestanden uit. Neem vergaderingen alleen met toestemming op.
+Scrol omhoog om terug te lezen. Druk opnieuw om in te voegen of annuleer met Escape.
 
-Laat sprekers onderscheiden. Bewerk je tekst, kopieer hem of bewaar een bestand.
+Schrijf audiobestanden uit of neem met toestemming een vergadering op.
 
-Onder Transcripts staan je drie laatste teksten. Kies Alle transcripts voor de bibliotheek.
+Onderscheid sprekers, bewerk de tekst, kopieer of bewaar hem.
 
-Zoek, filter of verwijder een transcript. Je teksten blijven op je Mac. In de instellingen kun je het bewaren uitzetten.
+Onder Transcripts staan je drie laatste teksten.
+
+Zoek, filter of verwijder teksten in je bibliotheek. Je kunt lokaal bewaren ook uitzetten.
+
+Bekijk en exporteer je gebruik en kosten per model of periode.
+
+Lees wat er nieuw is bij Over Causette. In de instellingen beheer je updates.

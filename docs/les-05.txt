@@ -1,0 +1,9 @@
+Klik op het golfje en kies Gebruik en kosten. Kies de laatste dertig dagen. Met de filters ernaast beperk je het overzicht tot één activiteit, model of status.
+
+Onder het subtotaal zie je welk bedrag is geschat. Klik op Specificatie voor de verdeling. Onbekende kosten tellen niet mee. Controleer je factuur bij OpenAI.
+
+Klik op een balk in de grafiek. Je ziet nu de aanvragen van die dag. Open een aanvraag om de berekening te bekijken.
+
+Hier zie je een minuut live dictaat. De schatting gebruikt de lokaal gemeten duur. Bij sprekerherkenning telt het aantal tokens mee.
+
+Ga terug naar het overzicht en klik op Exporteer. Kies een bestand voor je spreadsheet of bewaar de volledige selectie als één rapport in het formaat JSON.

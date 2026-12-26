@@ -1,4 +1,4 @@
-Causette start in het Engels. Kies bij App language voor Nederlands. Met System volg je de taal van je Mac.
+Causette volgt standaard de taal en weergave van je Mac. Kies bij App-taal voor Nederlands en bij Weergave voor licht of donker als je dat prettiger vindt.
 
 Bewaar je sleutel voor de API van OpenAI. Kies Geef toegang en sta Causette toe bij Toegankelijkheid.
 
@@ -9,5 +9,7 @@ Kies bij Gesproken taal voor Nederlands en gebruik het live model. Voeg Studio M
 Klik in je bericht. Druk op Option en spatie en sta het gebruik van je microfoon toe. Het streepje links beweegt zodra je praat.
 
 Het venster groeit mee tot tien regels. Scrol omhoog om het begin terug te lezen. Zodra je weer onderaan bent, volgt de tekst je stem vanzelf.
+
+Staat er een typefout in de naam van Noor? Selecteer het woord en typ de juiste naam. Met Command Z maak je de correctie ongedaan. Met Shift Command Z doe je die opnieuw.
 
 Druk weer op Option en spatie om de tekst in te voegen. Houd je cursor op dezelfde plek. Met Escape of het kruisje annuleer je.

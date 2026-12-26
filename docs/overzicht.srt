@@ -1,92 +1,85 @@
 1
-00:00:00,550 --> 00:00:03,260
+00:00:00,550 --> 00:00:03,380
 Met Causette dicteer je
 in je favoriete apps.
 
 2
-00:00:03,510 --> 00:00:06,190
-Kies bij App language
-voor Nederlands, bewaar
+00:00:03,430 --> 00:00:08,260
+Kies je taal en weergave, bewaar je
+sleutel en geef toegang voor tekstinvoer.
 
 3
-00:00:06,190 --> 00:00:08,620
-je sleutel en geef
-toegang voor tekstinvoer.
+00:00:08,390 --> 00:00:09,740
+Start bij het inloggen.
 
 4
-00:00:08,870 --> 00:00:10,700
-Start automatisch bij het inloggen.
+00:00:09,990 --> 00:00:12,620
+Kies je dicteermodel en gesproken taal.
 
 5
-00:00:10,950 --> 00:00:14,300
-Kies je sneltoets,
-dicteermodel en gesproken taal.
-
-6
-00:00:14,550 --> 00:00:16,460
+00:00:12,710 --> 00:00:14,820
 Voeg namen toe aan je woordenlijst.
 
+6
+00:00:14,950 --> 00:00:19,100
+Onder Sneltoetsen kun je combinaties
+opnemen, wissen en herstellen.
+
 7
-00:00:16,710 --> 00:00:19,780
-Druk op Option en spatie
-en begin te praten.
+00:00:19,190 --> 00:00:21,100
+Druk op Option en spatie.
 
 8
-00:00:19,830 --> 00:00:22,020
-Het golfje beweegt mee met je stem.
+00:00:21,350 --> 00:00:23,380
+Het golfje beweegt met je stem.
 
 9
-00:00:22,070 --> 00:00:24,220
-Bij lange teksten scrolt het venster mee.
+00:00:23,430 --> 00:00:25,740
+Corrigeer de tekst terwijl je spreekt.
 
 10
-00:00:24,470 --> 00:00:26,380
+00:00:25,830 --> 00:00:28,020
 Scrol omhoog om terug te lezen.
 
 11
-00:00:26,550 --> 00:00:29,900
+00:00:28,070 --> 00:00:31,580
 Druk opnieuw om in te voegen
 of annuleer met Escape.
 
 12
-00:00:30,150 --> 00:00:32,940
-Via het menu schrijf je
-ook audiobestanden uit.
+00:00:31,910 --> 00:00:35,740
+Schrijf audiobestanden uit of neem
+met toestemming een vergadering op.
 
 13
-00:00:33,030 --> 00:00:35,420
-Neem vergaderingen alleen
-met toestemming op.
+00:00:35,910 --> 00:00:40,300
+Onderscheid sprekers, bewerk de
+tekst, kopieer of bewaar hem.
 
 14
-00:00:35,590 --> 00:00:37,300
-Laat sprekers onderscheiden.
-
-15
-00:00:37,350 --> 00:00:40,820
-Bewerk je tekst, kopieer
-hem of bewaar een bestand.
-
-16
-00:00:40,870 --> 00:00:43,660
+00:00:40,390 --> 00:00:43,100
 Onder Transcripts staan
 je drie laatste teksten.
 
+15
+00:00:43,430 --> 00:00:46,700
+Zoek, filter of verwijder
+teksten in je bibliotheek.
+
+16
+00:00:46,870 --> 00:00:49,180
+Je kunt lokaal bewaren ook uitzetten.
+
 17
-00:00:43,910 --> 00:00:46,620
-Kies Alle transcripts
-voor de bibliotheek.
+00:00:49,270 --> 00:00:53,420
+Bekijk en exporteer je gebruik
+en kosten per model of periode.
 
 18
-00:00:46,710 --> 00:00:49,620
-Zoek, filter of verwijder een transcript.
+00:00:53,510 --> 00:00:55,900
+Lees wat er nieuw is bij Over Causette.
 
 19
-00:00:49,670 --> 00:00:51,420
-Je teksten blijven op je Mac.
-
-20
-00:00:51,590 --> 00:00:54,220
-In de instellingen kun je
-het bewaren uitzetten.
+00:00:56,150 --> 00:00:58,460
+In de instellingen beheer je updates.
 

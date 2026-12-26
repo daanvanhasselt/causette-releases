@@ -8,6 +8,6 @@ Klik op Kopieer voor de hele tekst. Met de pijl ernaast bewaar je een tekstbesta
 
 Dubbelklik in de lijst om een bewerkbare kopie te openen. Pas bijvoorbeeld de namen van de sprekers aan. Het origineel blijft in de bibliotheek staan.
 
-Een tekst niet meer nodig? Klik op de prullenmand en bevestig dat je het transcript wilt verwijderen.
+Een tekst niet meer nodig? Klik op de prullenmand en bevestig dat je het transcript wilt verwijderen. Met Command Z haal je de tekst terug zolang de bibliotheek open is.
 
 Causette bewaart standaard de tekst op je Mac, zonder audio. Zet deze optie uit om nieuwe teksten buiten de bibliotheek te houden. Eerdere teksten blijven bewaard.

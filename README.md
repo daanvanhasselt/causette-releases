@@ -6,7 +6,7 @@ Zet je cursor in een tekstveld en druk op **⌥ Spatie**. Spreek je tekst in en 
 
 ## Aan de slag
 
-Causette start in het Engels. Kies **Settings… → App language → Nederlands** voor de Nederlandse interface. Met **System** volgt Causette de taalvoorkeuren van macOS. De keuze blijft bewaard. **Spoken language** (Gesproken taal) bepaalt apart in welke taal je dicteert.
+Causette volgt standaard de primaire taal en de weergave van je Mac. Bij een andere taal dan Nederlands gebruikt Causette Engels. Kies **Instellingen… → Algemeen** (Settings… → General) om de app-taal of weergave te wijzigen. Je keuze blijft bewaard. **Gesproken taal** bepaalt apart in welke taal je dicteert.
 
 1. Pak het zipbestand uit en sleep Causette naar **Programma’s**. Je hebt macOS 15 of nieuwer nodig op een Mac met Apple Silicon of Intel.
 2. Open Causette en bewaar je eigen [OpenAI-API-sleutel](https://platform.openai.com/api-keys). Je sleutel gaat in de macOS-sleutelhanger. Het gebruik van de API kost geld.
@@ -15,13 +15,37 @@ Causette start in het Engels. Kies **Settings… → App language → Nederlands
 
 Met het live model zie je de tekst tijdens het spreken. Het venster groeit mee tot tien regels. Scrol omhoog om terug te lezen en weer helemaal omlaag om je stem te volgen. Onder **Transcripts** open je direct een van de drie meest recente teksten.
 
+Met het live model kun je tijdens het dicteren meteen typen in het zwevende venster. De cursor volgt de nieuwe tekst zolang hij achteraan staat. Selecteer met **⇧←** een letter of met **⌥⇧←** een woord en typ de correctie. Je kunt ook klikken of met **Backspace** wissen. Nieuwe spraak komt achteraan, ook als je midden in de tekst bezig bent. Met **⌘Z** en **⇧⌘Z** kun je je correcties ongedaan maken en opnieuw uitvoeren.
+
+Druk opnieuw op je sneltoets om de tekst in het oorspronkelijke veld in te voegen. Causette geeft je correcties voorrang bij het verwerken van de definitieve transcriptie. De bibliotheek bewaart dezelfde tekst als je het bewaren hebt ingeschakeld.
+
 ## Transcripts terugvinden
 
 [Bekijk les 4 over de bibliotheek](https://daanvanhasselt.github.io/causette-releases/#les-04)
 
 Kies **Transcripts → Alle transcripts…** in het menubalkmenu om door je dictaten, vergaderingen en uitgeschreven bestanden te bladeren. Zoek met **⌘F** in de volledige tekst of filter op bron. Kopieer het hele transcript met **⇧⌘C** of bewaar een tekstbestand met **⌘S**. Dubbelklik op een transcript om een kopie te bewerken. Via de prullenmand verwijder je het geselecteerde transcript na bevestiging.
 
-Causette bewaart standaard de oorspronkelijke tekst, datum en bron op je Mac tot je het transcript verwijdert. De bibliotheek bevat geen audio. Via **Instellingen… → Bewaar transcripts op deze Mac** kun je het bewaren van nieuwe teksten uitschakelen. Bestaande transcripts blijven bewaard.
+Causette bewaart standaard de oorspronkelijke tekst, datum en bron op je Mac tot je het transcript verwijdert. Met **⌘Z** herstel je een verwijderd transcript zolang het bibliotheekvenster open is. De bibliotheek bevat geen audio. Via **Instellingen… → Bewaar transcripts op deze Mac** kun je het bewaren van nieuwe teksten uitschakelen. Bestaande transcripts blijven bewaard.
+
+## OpenAI-gebruik en kosten
+
+[Bekijk les 5 over gebruik en kosten](https://daanvanhasselt.github.io/causette-releases/#les-05)
+
+Kies **Gebruik en kosten…** (Engels **Usage & Costs…**) in het menubalkmenu. Kies een periode, activiteit, model en status. Klik op een balk of regel om de onderliggende aanvragen te bekijken. Onder **Opdrachten** zie je alle delen en herhaalde pogingen van dezelfde opname binnen je selectie. Klik op een aanvraag voor aantallen, tarieven en kosten per onderdeel.
+
+**Specificatie** toont welk deel van het subtotaal is berekend uit door OpenAI gemeld verbruik en welk deel is geschat op basis van lokaal gemeten audioduur. De prijs per minuut geldt voor [live dicteren](https://developers.openai.com/api/docs/models/gpt-live-transcribe) en [gewone transcriptie](https://developers.openai.com/api/docs/models/gpt-transcribe). Bij [sprekerherkenning](https://developers.openai.com/api/docs/models/gpt-4o-transcribe-diarize) tellen audio-invoer, tekstinvoer en tekstuitvoer apart mee. Tokens ontbreken bij sommige modellen. Een streepje betekent dat een waarde onbekend is. De audioduur telt alle pogingen mee. Aanvragen zonder berekenbare prijs blijven buiten het subtotaal.
+
+**Exporteer** bewaart de huidige selectie als CSV met losse aanvragen of groepscijfers, of als JSON met beide. CSV gebruikt UTC-tijdstippen en een punt als decimaalteken. De periodekeuze volgt de lokale kalender.
+
+De registratie begint bij de eerste aanvraag vanaf versie 0.1.4 op deze Mac. Het kostenlog blijft lokaal bewaard tot je het verwijdert. Causette synchroniseert het log niet. Causette bewaart gebruiksgegevens lokaal, ook als je geen transcripts bewaart. Het log bevat geen opnames, tekst, bestandsnamen of sleutels. De bedragen zijn gebaseerd op de standaardtarieven in USD bij de aanvraag. Voor gefactureerde kosten, kortingen en ander accountgebruik raadpleeg je het [OpenAI-dashboard](https://platform.openai.com/usage).
+
+## Sneltoetsen en versiegeschiedenis
+
+[Bekijk les 6 over sneltoetsen](https://daanvanhasselt.github.io/causette-releases/#les-06)
+
+Open **Instellingen… → Sneltoetsen**, klik op de combinatie en druk de nieuwe toetsen tegelijk in. **Esc** annuleert. Het kruisje wist een sneltoets en de ronde pijl herstelt de standaard. Alleen **Start en stop** werkt ook buiten Causette. Is de combinatie bezet, dan blijft je eerdere keuze behouden.
+
+In **Over Causette** vind je het versienummer, de build en de volledige versiegeschiedenis. Deze informatie is ook offline beschikbaar. De app gebruikt lokale macOS-diagnostiek voor het starten, fouten en herstel. Er gaat geen diagnostiek naar een externe dienst.
 
 ## Automatisch starten
 
