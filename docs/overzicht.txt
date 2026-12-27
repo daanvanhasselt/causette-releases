@@ -18,4 +18,6 @@ Zoek, filter of verwijder teksten in je bibliotheek. Je kunt lokaal bewaren ook 
 
 Bekijk en exporteer je gebruik en kosten per model of periode.
 
+Bij Privacy en hulp kun je diagnostiek delen, feedback geven en tijdelijk hulp krijgen.
+
 Lees wat er nieuw is bij Over Causette. In de instellingen beheer je updates.

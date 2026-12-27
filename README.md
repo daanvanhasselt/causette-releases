@@ -45,7 +45,19 @@ De registratie begint bij de eerste aanvraag vanaf versie 0.1.4 op deze Mac. Het
 
 Open **Instellingen… → Sneltoetsen**, klik op de combinatie en druk de nieuwe toetsen tegelijk in. **Esc** annuleert. Het kruisje wist een sneltoets en de ronde pijl herstelt de standaard. Alleen **Start en stop** werkt ook buiten Causette. Is de combinatie bezet, dan blijft je eerdere keuze behouden.
 
-In **Over Causette** vind je het versienummer, de build en de volledige versiegeschiedenis. Deze informatie is ook offline beschikbaar. De app gebruikt lokale macOS-diagnostiek voor het starten, fouten en herstel. Er gaat geen diagnostiek naar een externe dienst.
+In **Over Causette** vind je het versienummer, de build en de volledige versiegeschiedenis. Deze informatie is ook offline beschikbaar.
+
+## Privacy en hulp
+
+[Bekijk les 7 over diagnostiek en hulp](https://daanvanhasselt.github.io/causette-releases/#les-07)
+
+Causette registreert starten, technische fouten en herstel lokaal in het macOS-systeemlog. **Instellingen → Privacy en hulp → Deel diagnostiek** staat standaard uit. Als je het aanzet, krijgt Coulisse crashrapporten, versies, prestatiemetingen en vaste meldingen over functiegebruik en fouten. De app gebruikt een willekeurige sessiecode zonder blijvend installatie- of gebruikersnummer. Audio, transcripts, bestandsnamen en API-sleutels blijven buiten deze metingen.
+
+- **Geef feedback** verstuurt je categorie en tekst zonder schermafbeelding of sessiecode. Laat persoonsgegevens en sleutels weg.
+- **Bekijk diagnostisch rapport** toont de macOS-versie, de build en recente technische meldingen. Pas na **Verstuur rapport** krijg je een code die je binnen tien minuten aan de helpdesk kunt geven.
+- **Vraag hulpcode aan** geeft een code voor vijf minuten. Na je aparte toestemming ziet de helpdesk nieuwe technische meldingen gedurende maximaal een uur. Kies **Stop** of sluit Instellingen om dit te beëindigen.
+
+Zonder verbinding wacht de verzending van metingen en feedback. Zet delen uit om de live hulp te stoppen en de lokale wachtrij te wissen. Al ontvangen gegevens blijven bij Coulisse. Wil je het delen daarna weer aanzetten, sluit Causette dan af en open de app opnieuw.
 
 ## Automatisch starten
 
