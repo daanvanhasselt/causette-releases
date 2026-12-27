@@ -2,7 +2,9 @@
 
 Zet je cursor in een tekstveld en druk op **⌥ Spatie**. Spreek je tekst in en druk nog eens om hem in te voegen. Met **Esc** of het kruisje annuleer je.
 
-[Download Causette voor Mac](https://github.com/daanvanhasselt/causette-releases/releases/latest) · [Bekijk de Nederlandse videolessen](https://daanvanhasselt.github.io/causette-releases/)
+[Download Causette voor Mac](https://github.com/daanvanhasselt/causette-releases/releases/latest) · [Bekijk de Engelse videolessen](https://daanvanhasselt.github.io/causette-releases/)
+
+Via **Help → Videolessen** in het menubalkmenu open je het overzicht en zeven Engelstalige lessen. In een venster van Causette werkt ook **⌘?**. Je kunt zonder internet zoeken, een zin aanklikken om erheen te springen en de ondertiteling aanzetten.
 
 ## Aan de slag
 
@@ -13,7 +15,7 @@ Causette volgt standaard de primaire taal en de weergave van je Mac. Bij een and
 3. Klik op **Geef toegang…** en schakel Causette in bij **Toegankelijkheid** voor tekstinvoer. Sta bij het eerste dictaat de microfoon toe.
 4. Via het golfje in de menubalk kies je een sneltoets, dicteermodel en gesproken taal. Zet bijzondere namen en termen op aparte regels in de woordenlijst.
 
-Met het live model zie je de tekst tijdens het spreken. Het venster groeit mee tot tien regels. Scrol omhoog om terug te lezen en weer helemaal omlaag om je stem te volgen. Onder **Transcripts** open je direct een van de drie meest recente teksten.
+Met het live model zie je de tekst tijdens het spreken. Het venster groeit mee tot tien regels. Scrol omhoog om terug te lezen en weer helemaal omlaag om je stem te volgen. Klik onder **Transcripts** op een van de drie meest recente teksten om het hele transcript naar het klembord te kopiëren.
 
 Met het live model kun je tijdens het dicteren meteen typen in het zwevende venster. De cursor volgt de nieuwe tekst zolang hij achteraan staat. Selecteer met **⇧←** een letter of met **⌥⇧←** een woord en typ de correctie. Je kunt ook klikken of met **Backspace** wissen. Nieuwe spraak komt achteraan, ook als je midden in de tekst bezig bent. Met **⌘Z** en **⇧⌘Z** kun je je correcties ongedaan maken en opnieuw uitvoeren.
 
@@ -31,7 +33,7 @@ Causette bewaart standaard de oorspronkelijke tekst, datum en bron op je Mac tot
 
 [Bekijk les 5 over gebruik en kosten](https://daanvanhasselt.github.io/causette-releases/#les-05)
 
-Kies **Gebruik en kosten…** (Engels **Usage & Costs…**) in het menubalkmenu. Kies een periode, activiteit, model en status. Klik op een balk of regel om de onderliggende aanvragen te bekijken. Onder **Opdrachten** zie je alle delen en herhaalde pogingen van dezelfde opname binnen je selectie. Klik op een aanvraag voor aantallen, tarieven en kosten per onderdeel.
+Open **Instellingen… → Algemeen → Gebruik en kosten…** (Engels **Settings… → General → Usage & Costs…**). Kies een periode, activiteit, model en status. Klik op een balk of regel om de onderliggende aanvragen te bekijken. Onder **Opdrachten** zie je alle delen en herhaalde pogingen van dezelfde opname binnen je selectie. Klik op een aanvraag voor aantallen, tarieven en kosten per onderdeel.
 
 **Specificatie** toont welk deel van het subtotaal is berekend uit door OpenAI gemeld verbruik en welk deel is geschat op basis van lokaal gemeten audioduur. De prijs per minuut geldt voor [live dicteren](https://developers.openai.com/api/docs/models/gpt-live-transcribe) en [gewone transcriptie](https://developers.openai.com/api/docs/models/gpt-transcribe). Bij [sprekerherkenning](https://developers.openai.com/api/docs/models/gpt-4o-transcribe-diarize) tellen audio-invoer, tekstinvoer en tekstuitvoer apart mee. Tokens ontbreken bij sommige modellen. Een streepje betekent dat een waarde onbekend is. De audioduur telt alle pogingen mee. Aanvragen zonder berekenbare prijs blijven buiten het subtotaal.
 
