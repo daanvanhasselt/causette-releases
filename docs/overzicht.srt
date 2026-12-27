@@ -1,94 +1,81 @@
 1
-00:00:00,550 --> 00:00:03,380
-Met Causette dicteer je
-in je favoriete apps.
+00:00:00,550 --> 00:00:03,260
+Dictate into your favorite
+apps with Causette.
 
 2
-00:00:03,430 --> 00:00:07,900
-Kies je taal en weergave, bewaar je
-sleutel en geef toegang voor tekstinvoer.
+00:00:03,350 --> 00:00:07,100
+Choose your language and appearance,
+then set up your OpenAI key.
 
 3
-00:00:08,150 --> 00:00:09,420
-Start bij het inloggen.
+00:00:07,173 --> 00:00:11,483
+Launch at login, pick a model and
+add names to your vocabulary.
 
 4
-00:00:09,590 --> 00:00:11,900
-Kies je dicteermodel en gesproken taal.
+00:00:11,575 --> 00:00:15,405
+Record, clear or restore
+shortcuts in Settings.
 
 5
-00:00:12,070 --> 00:00:14,140
-Voeg namen toe aan je woordenlijst.
+00:00:15,481 --> 00:00:17,631
+Press Option Space to dictate.
 
 6
-00:00:14,230 --> 00:00:18,260
-Onder Sneltoetsen kun je combinaties
-opnemen, wissen en herstellen.
+00:00:17,961 --> 00:00:19,711
+Fix words as you speak.
 
 7
-00:00:18,310 --> 00:00:20,340
-Druk op Option en spatie.
+00:00:19,805 --> 00:00:21,475
+Scroll back to read.
 
 8
-00:00:20,390 --> 00:00:22,300
-Het golfje beweegt met je stem.
+00:00:21,565 --> 00:00:25,235
+Press again to insert,
+or Escape to cancel.
 
 9
-00:00:22,470 --> 00:00:24,700
-Corrigeer de tekst terwijl je spreekt.
+00:00:25,330 --> 00:00:29,480
+Transcribe audio files or record
+meetings with permission.
 
 10
-00:00:24,790 --> 00:00:26,860
-Scrol omhoog om terug te lezen.
+00:00:29,576 --> 00:00:33,566
+Identify speakers,
+edit their names and save a copy.
 
 11
-00:00:26,870 --> 00:00:30,380
-Druk opnieuw om in te voegen
-of annuleer met Escape.
+00:00:33,639 --> 00:00:36,829
+Click a recent transcript
+to copy the full text.
 
 12
-00:00:30,470 --> 00:00:34,510
-Schrijf audiobestanden uit of neem
-met toestemming een vergadering op.
+00:00:36,918 --> 00:00:40,348
+Search, filter or delete
+saved transcripts.
 
 13
-00:00:34,510 --> 00:00:38,820
-Onderscheid sprekers, bewerk de
-tekst, kopieer of bewaar hem.
+00:00:40,438 --> 00:00:42,508
+You can turn off local storage.
 
 14
-00:00:38,870 --> 00:00:41,910
-Onder Transcripts staan
-je drie laatste teksten.
+00:00:42,600 --> 00:00:47,150
+Open General settings to review
+and export your OpenAI costs.
 
 15
-00:00:41,910 --> 00:00:45,180
-Zoek, filter of verwijder
-teksten in je bibliotheek.
+00:00:47,237 --> 00:00:52,427
+Choose whether to share diagnostics,
+send feedback or request live support.
 
 16
-00:00:45,190 --> 00:00:47,580
-Je kunt lokaal bewaren ook uitzetten.
+00:00:52,502 --> 00:00:55,622
+Check version history in
+About, manage updates in
 
 17
-00:00:47,670 --> 00:00:51,740
-Bekijk en exporteer je gebruik
-en kosten per model of periode.
-
-18
-00:00:51,830 --> 00:00:54,780
-Bij Privacy en hulp kun
-je diagnostiek delen,
-
-19
-00:00:54,830 --> 00:00:57,260
-feedback geven en tijdelijk hulp krijgen.
-
-20
-00:00:57,350 --> 00:00:59,660
-Lees wat er nieuw is bij Over Causette.
-
-21
-00:00:59,830 --> 00:01:02,060
-In de instellingen beheer je updates.
+00:00:55,622 --> 00:00:59,452
+Settings and open these
+tutorials offline from Help.
 

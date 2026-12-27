@@ -1,7 +1,7 @@
-Vraag eerst toestemming aan de deelnemers. Kies Neem vergadering op in het menu en zet sprekerherkenning aan.
+Ask everyone for permission before recording. Enable speaker identification, then choose Record Meeting from the menu.
 
-Geef toegang tot je microfoon en systeemaudio. Gebruik een koptelefoon tegen echo. Stop de opname na de vergadering.
+Allow microphone and system audio access. Use headphones to avoid echoes. Click the white square when the meeting ends.
 
-Na het stoppen gaat het geluid naar OpenAI. De letters geven de sprekers aan. Bij lange opnames kunnen die per deel verschillen. Vervang ze zo nodig door namen.
+Causette sends the audio to OpenAI when you stop. Replace speaker letters with names. Check each section of a long meeting because the labels can change.
 
-Klik op Bewaar en kies de bestemming. Onder Transcripts kun je de oorspronkelijke tekst opnieuw openen.
+Click Save and choose a destination. To read the original again, open Transcripts and choose All Transcripts.

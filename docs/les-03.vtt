@@ -1,52 +1,48 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:02.940
-Vraag eerst toestemming
-aan de deelnemers.
+00:00:00.550 --> 00:00:03.500
+Ask everyone for permission
+before recording.
 
 2
-00:00:03.350 --> 00:00:07.500
-Kies Neem vergadering op in het
-menu en zet sprekerherkenning aan.
+00:00:03.590 --> 00:00:08.380
+Enable speaker identification,
+then choose Record Meeting from the menu.
 
 3
-00:00:07.830 --> 00:00:10.620
-Geef toegang tot je
-microfoon en systeemaudio.
+00:00:08.531 --> 00:00:11.481
+Allow microphone and system audio access.
 
 4
-00:00:10.870 --> 00:00:13.220
-Gebruik een koptelefoon tegen echo.
+00:00:11.571 --> 00:00:13.881
+Use headphones to avoid echoes.
 
 5
-00:00:13.350 --> 00:00:15.420
-Stop de opname na de vergadering.
+00:00:13.971 --> 00:00:16.601
+Click the white square
+when the meeting ends.
 
 6
-00:00:15.750 --> 00:00:18.220
-Na het stoppen gaat het
-geluid naar OpenAI.
+00:00:16.695 --> 00:00:19.965
+Causette sends the audio
+to OpenAI when you stop.
 
 7
-00:00:18.470 --> 00:00:20.300
-De letters geven de sprekers aan.
+00:00:20.055 --> 00:00:22.365
+Replace speaker letters with names.
 
 8
-00:00:20.550 --> 00:00:22.940
-Bij lange opnames kunnen
-die per deel verschillen.
+00:00:22.455 --> 00:00:26.205
+Check each section of a long meeting
+because the labels can change.
 
 9
-00:00:23.190 --> 00:00:24.860
-Vervang ze zo nodig door namen.
+00:00:26.374 --> 00:00:28.684
+Click Save and choose a destination.
 
 10
-00:00:25.110 --> 00:00:27.260
-Klik op Bewaar en kies de bestemming.
-
-11
-00:00:27.510 --> 00:00:31.020
-Onder Transcripts kun je de
-oorspronkelijke tekst opnieuw openen.
+00:00:29.014 --> 00:00:33.804
+To read the original again, open
+Transcripts and choose All Transcripts.
 

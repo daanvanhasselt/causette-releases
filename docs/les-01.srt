@@ -1,107 +1,93 @@
 1
-00:00:00,550 --> 00:00:03,900
-Causette volgt standaard de
-taal en weergave van je Mac.
+00:00:00,550 --> 00:00:01,660
+Open Settings.
 
 2
-00:00:03,990 --> 00:00:07,030
-Kies bij App-taal voor
-Nederlands en bij Weergave
+00:00:01,990 --> 00:00:04,060
+Causette follows your Mac by default.
 
 3
-00:00:07,030 --> 00:00:09,620
-voor licht of donker als
-je dat prettiger vindt.
+00:00:04,390 --> 00:00:09,100
+Choose English under App language and
+select a light or dark appearance.
 
 4
-00:00:09,750 --> 00:00:12,780
-Bewaar je sleutel voor de API van OpenAI.
+00:00:09,184 --> 00:00:11,904
+Save your OpenAI API key.
 
 5
-00:00:13,110 --> 00:00:16,940
-Kies Geef toegang en sta Causette
-toe bij Toegankelijkheid.
+00:00:11,904 --> 00:00:14,854
+Click Allow Access and
+enable Causette under
 
 6
-00:00:17,110 --> 00:00:19,900
-Wil je Causette meteen in de
-menubalk zien als je inlogt?
+00:00:15,144 --> 00:00:17,654
+Accessibility so it can insert your text.
 
 7
-00:00:19,990 --> 00:00:21,820
-Zet Start bij inloggen aan.
+00:00:17,740 --> 00:00:20,450
+Want the waveform in your
+menu bar when you sign in?
 
 8
-00:00:22,150 --> 00:00:24,700
-Geef zo nodig toestemming
-in Systeeminstellingen.
+00:00:20,540 --> 00:00:24,690
+Enable launch at login and approve
+it in System Settings if prompted.
 
 9
-00:00:25,030 --> 00:00:28,780
-Kies bij Gesproken taal voor
-Nederlands en gebruik het live model.
+00:00:24,781 --> 00:00:28,531
+Choose the live model and set
+your spoken language to English.
 
 10
-00:00:29,110 --> 00:00:32,700
-Voeg Studio Marijn toe om de
-herkenning van die naam te verbeteren.
+00:00:28,621 --> 00:00:33,251
+Add one name per line, like Studio
+Marlin, to help with recognition.
 
 11
-00:00:32,870 --> 00:00:34,180
-Klik in je bericht.
+00:00:33,336 --> 00:00:36,366
+Click in your message
+and press Option Space.
 
 12
-00:00:34,230 --> 00:00:38,220
-Druk op Option en spatie en sta
-het gebruik van je microfoon toe.
+00:00:36,456 --> 00:00:38,446
+Allow microphone access.
 
 13
-00:00:38,550 --> 00:00:41,180
-Het streepje links
-beweegt zodra je praat.
+00:00:38,536 --> 00:00:41,406
+Watch the line on the
+left move as you speak.
 
 14
-00:00:41,430 --> 00:00:43,820
-Het venster groeit mee tot tien regels.
+00:00:41,500 --> 00:00:43,730
+The panel grows to ten lines.
 
 15
-00:00:44,150 --> 00:00:46,460
-Scrol omhoog om het begin terug te lezen.
+00:00:43,820 --> 00:00:46,370
+Scroll up to check your opening sentence.
 
 16
-00:00:46,710 --> 00:00:50,260
-Zodra je weer onderaan bent,
-volgt de tekst je stem vanzelf.
+00:00:46,380 --> 00:00:49,890
+Scroll back to the bottom to
+follow new words automatically.
 
 17
-00:00:50,390 --> 00:00:52,540
-Staat er een typefout
-in de naam van Noor?
+00:00:49,978 --> 00:00:53,728
+If a name comes out wrong,
+select it and type the correction.
 
 18
-00:00:52,870 --> 00:00:55,340
-Selecteer het woord en
-typ de juiste naam.
+00:00:53,818 --> 00:00:58,048
+Press Command Z to undo or
+Shift Command Z to redo.
 
 19
-00:00:55,430 --> 00:00:57,900
-Met Command Z maak je
-de correctie ongedaan.
+00:00:58,142 --> 00:01:02,852
+Press Option Space again or click the
+white square to insert the message.
 
 20
-00:00:58,150 --> 00:01:00,580
-Met Shift Command Z doe je die opnieuw.
-
-21
-00:01:00,710 --> 00:01:04,060
-Druk weer op Option en spatie
-om de tekst in te voegen.
-
-22
-00:01:04,150 --> 00:01:06,180
-Houd je cursor op dezelfde plek.
-
-23
-00:01:06,230 --> 00:01:08,780
-Met Escape of het kruisje annuleer je.
+00:01:02,942 --> 00:01:06,372
+To discard it,
+press Escape or click the cross.
 

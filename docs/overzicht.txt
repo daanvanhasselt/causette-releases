@@ -1,23 +1,23 @@
-Met Causette dicteer je in je favoriete apps. Kies je taal en weergave, bewaar je sleutel en geef toegang voor tekstinvoer.
+Dictate into your favorite apps with Causette. Choose your language and appearance, then set up your OpenAI key.
 
-Start bij het inloggen. Kies je dicteermodel en gesproken taal. Voeg namen toe aan je woordenlijst.
+Launch at login, pick a model and add names to your vocabulary.
 
-Onder Sneltoetsen kun je combinaties opnemen, wissen en herstellen.
+Record, clear or restore shortcuts in Settings.
 
-Druk op Option en spatie. Het golfje beweegt met je stem. Corrigeer de tekst terwijl je spreekt.
+Press Option Space to dictate. Fix words as you speak.
 
-Scrol omhoog om terug te lezen. Druk opnieuw om in te voegen of annuleer met Escape.
+Scroll back to read. Press again to insert, or Escape to cancel.
 
-Schrijf audiobestanden uit of neem met toestemming een vergadering op.
+Transcribe audio files or record meetings with permission.
 
-Onderscheid sprekers, bewerk de tekst, kopieer of bewaar hem.
+Identify speakers, edit their names and save a copy.
 
-Onder Transcripts staan je drie laatste teksten.
+Click a recent transcript to copy the full text.
 
-Zoek, filter of verwijder teksten in je bibliotheek. Je kunt lokaal bewaren ook uitzetten.
+Search, filter or delete saved transcripts. You can turn off local storage.
 
-Bekijk en exporteer je gebruik en kosten per model of periode.
+Open General settings to review and export your OpenAI costs.
 
-Bij Privacy en hulp kun je diagnostiek delen, feedback geven en tijdelijk hulp krijgen.
+Choose whether to share diagnostics, send feedback or request live support.
 
-Lees wat er nieuw is bij Over Causette. In de instellingen beheer je updates.
+Check version history in About, manage updates in Settings and open these tutorials offline from Help.

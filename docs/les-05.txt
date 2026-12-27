@@ -1,9 +1,9 @@
-Klik op het golfje en kies Gebruik en kosten. Kies de laatste dertig dagen. Met de filters ernaast beperk je het overzicht tot één activiteit, model of status.
+Open Settings and click Usage and Costs under General. Choose the last thirty days, then filter by activity, model or status.
 
-Onder het subtotaal zie je welk bedrag is geschat. Klik op Specificatie voor de verdeling. Onbekende kosten tellen niet mee. Controleer je factuur bij OpenAI.
+Check how much of the subtotal is estimated. Open the breakdown for details. Unknown costs are excluded. Compare the total with your OpenAI invoice.
 
-Klik op een balk in de grafiek. Je ziet nu de aanvragen van die dag. Open een aanvraag om de berekening te bekijken.
+Click a bar to see requests for that day. Open one to check the calculation.
 
-Hier zie je een minuut live dictaat. De schatting gebruikt de lokaal gemeten duur. Bij sprekerherkenning telt het aantal tokens mee.
+Here, the estimate uses one minute of live dictation measured on your Mac. With speaker identification, the calculation uses tokens.
 
-Ga terug naar het overzicht en klik op Exporteer. Kies een bestand voor je spreadsheet of bewaar de volledige selectie als één rapport in het formaat JSON.
+Return to the report and click Export. Choose a spreadsheet file or save the full selection as a JSON report.

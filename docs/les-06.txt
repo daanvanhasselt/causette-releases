@@ -1,7 +1,7 @@
-Open Instellingen en kies Sneltoetsen. Start en stop werkt ook buiten Causette. De andere opdrachten gebruik je in de app.
+Open Settings and select Shortcuts. Start and stop works even in other apps. The remaining shortcuts work inside Causette.
 
-Klik op de combinatie bij Start en stop. Druk bijvoorbeeld tegelijk op Option, Shift en de spatiebalk. Wil je niets veranderen? Druk dan op Escape.
+Click the current shortcut for Start and stop. Try pressing Option, Shift and Space together. Press Escape to cancel.
 
-Is je combinatie al bezet? Kies een andere, of wis de combinatie eerst bij de andere opdracht.
+If another command already uses that shortcut, pick a different one or clear the existing assignment first.
 
-Met het kruisje wis je de sneltoets. De ronde pijl herstelt de standaard. Je kunt ook altijd via het golfje in de menubalk dicteren.
+Click the cross to clear a shortcut. Use the circular arrow to restore its default. You can always start dictation from the menu bar.

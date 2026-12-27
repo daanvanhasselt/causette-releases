@@ -1,33 +1,28 @@
 1
 00:00:00,550 --> 00:00:02,540
-Kies de taal waarin je spreekt.
+Set the language of your recording.
 
 2
-00:00:02,630 --> 00:00:07,060
-Klik in de menubalk op het golfje
-en kies Schrijf audiobestand uit.
+00:00:02,870 --> 00:00:07,260
+Click the waveform in the menu bar
+and choose Transcribe Audio File.
 
 3
-00:00:07,190 --> 00:00:08,460
-Selecteer je opname.
+00:00:07,356 --> 00:00:12,466
+Select the recording, choose whether to
+identify speakers and click Transcribe.
 
 4
-00:00:08,790 --> 00:00:12,620
-Kies of je sprekers wilt
-onderscheiden en klik op Schrijf uit.
+00:00:12,556 --> 00:00:15,186
+Check the draft and correct any mistakes.
 
 5
-00:00:12,870 --> 00:00:15,580
-Controleer daarna de tekst
-en pas hem eventueel aan.
+00:00:15,258 --> 00:00:18,698
+Click Save to create a
+text file, or Copy to
 
 6
-00:00:15,830 --> 00:00:18,580
-Klik op Bewaar om een
-tekstbestand te maken.
-
-7
-00:00:18,710 --> 00:00:21,980
-Met Kopieer zet je het hele
-transcript op je klembord.
+00:00:18,698 --> 00:00:21,088
+put the entire transcript
+on your clipboard.
 

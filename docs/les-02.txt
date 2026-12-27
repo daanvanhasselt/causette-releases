@@ -1,5 +1,5 @@
-Kies de taal waarin je spreekt. Klik in de menubalk op het golfje en kies Schrijf audiobestand uit.
+Set the language of your recording. Click the waveform in the menu bar and choose Transcribe Audio File.
 
-Selecteer je opname. Kies of je sprekers wilt onderscheiden en klik op Schrijf uit. Controleer daarna de tekst en pas hem eventueel aan.
+Select the recording, choose whether to identify speakers and click Transcribe. Check the draft and correct any mistakes.
 
-Klik op Bewaar om een tekstbestand te maken. Met Kopieer zet je het hele transcript op je klembord.
+Click Save to create a text file, or Copy to put the entire transcript on your clipboard.

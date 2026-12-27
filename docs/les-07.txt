@@ -1,9 +1,9 @@
-Lukt het uitschrijven van je vergadering niet? Open Instellingen en kies Privacy en hulp. Diagnostiek delen staat standaard uit. Zet het aan als je technische meldingen wilt delen. Je opname en transcript blijven buiten het rapport.
+Did your meeting transcription fail? Open Privacy and Support in Settings. Sharing is off by default. Turn it on to share diagnostics. Recordings and transcripts stay out of the report.
 
-Klik op Geef feedback. Beschrijf wat er misging. Bijvoorbeeld, het uitschrijven stopte halverwege. Laat namen en sleutels weg. Lees je bericht na en klik op Verstuur feedback.
+Open feedback and briefly describe the issue. For example, transcription stopped halfway through. Leave out names and keys. Review your message before sending it.
 
-Wil de helpdesk een rapport? Klik op Bekijk diagnostisch rapport. Controleer de meldingen en kies Verstuur rapport. Geef de code binnen tien minuten aan de helpdesk.
+If support needs a report, click Review Diagnostic Report. Check the events, send the report and give support the code within ten minutes.
 
-Voor live hulp vraag je een hulpcode aan. Die is vijf minuten geldig. Deel de code alleen met de helpdesk. Pas als jij toestemming geeft, kan de medewerker nieuwe technische meldingen zien.
+Request a support code. It lasts five minutes. Share it only with support. The agent can see new technical events once you approve the session.
 
-Kies Stop of sluit Instellingen om de live hulp te beëindigen. Zet ook Deel diagnostiek uit als je niets meer wilt delen. Daarmee wis je de meldingen die nog niet zijn verstuurd.
+Click Stop or close Settings to end the session. Turn off diagnostics to stop sharing and clear unsent events.
