@@ -21,6 +21,8 @@ Met het live model kun je tijdens het dicteren meteen typen in het zwevende vens
 
 Druk opnieuw op je sneltoets om de tekst in het oorspronkelijke veld in te voegen. Causette geeft je correcties voorrang bij het verwerken van de definitieve transcriptie. De bibliotheek bewaart dezelfde tekst als je het bewaren hebt ingeschakeld.
 
+In iTerm2 mag de cursor tijdens het dicteren verschuiven door nieuwe uitvoer. Blijf in hetzelfde paneel als je Herdr gebruikt. macOS kan meerdere panelen als één tekstgebied zien. In WhatsApp gebruikt Causette bij voorkeur de plakfunctie van de app.
+
 Kan Causette je dictaat niet invoegen? In de melding kies je **Kopieer** voor de volledige tekst, of je klikt eerst in het gewenste tekstveld en kiest **Voeg in**. Met het kruisje sluit je de melding zonder iets te kopiëren of in te voegen. Doe je niets, dan verdwijnt de melding na 15 seconden. Zolang de muisaanwijzer erop staat, blijft ze zichtbaar.
 
 ## Transcripts terugvinden
