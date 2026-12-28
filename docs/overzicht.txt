@@ -8,6 +8,8 @@ Press Option Space to dictate. Fix words as you speak.
 
 Scroll back to read. Press again to insert, or Escape to cancel.
 
+Lost the original field? Copy your dictation or insert it elsewhere.
+
 Transcribe audio files or record meetings with permission.
 
 Identify speakers, edit their names and save a copy.

@@ -13,3 +13,5 @@ The panel grows to ten lines. Scroll up to check your opening sentence. Scroll b
 If a name comes out wrong, select it and type the correction. Press Command Z to undo or Shift Command Z to redo.
 
 Press Option Space again or click the white square to insert the message. To discard it, press Escape or click the cross.
+
+If the original field disappears, click in another text field and choose Insert. Choose Copy for the full text, or let the notice disappear after fifteen seconds.

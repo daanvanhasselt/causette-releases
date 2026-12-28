@@ -21,6 +21,8 @@ Met het live model kun je tijdens het dicteren meteen typen in het zwevende vens
 
 Druk opnieuw op je sneltoets om de tekst in het oorspronkelijke veld in te voegen. Causette geeft je correcties voorrang bij het verwerken van de definitieve transcriptie. De bibliotheek bewaart dezelfde tekst als je het bewaren hebt ingeschakeld.
 
+Kan Causette je dictaat niet invoegen? In de melding kies je **Kopieer** voor de volledige tekst, of je klikt eerst in het gewenste tekstveld en kiest **Voeg in**. Met het kruisje sluit je de melding zonder iets te kopiëren of in te voegen. Doe je niets, dan verdwijnt de melding na 15 seconden. Zolang de muisaanwijzer erop staat, blijft ze zichtbaar.
+
 ## Transcripts terugvinden
 
 [Bekijk les 4 over de bibliotheek](https://daanvanhasselt.github.io/causette-releases/#les-04)
