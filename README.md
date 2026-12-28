@@ -84,3 +84,7 @@ Vraag vooraf toestemming aan de deelnemers. Causette neemt je microfoon en het g
 - Voor transcriptie gaat audio naar OpenAI. Dat gebeurt tijdens het dicteren, bij het uitschrijven van een bestand en na het stoppen van een vergadering. Opnames worden tijdelijk op schijf verwerkt.
 - In sommige editors gebruikt Causette het klembord om tekst in te voegen. Beveiligde velden worden overgeslagen.
 - In de instellingen kun je automatische updatecontroles uitschakelen. Je kiest zelf wanneer je een update installeert.
+
+## Sessie delen
+
+Na het inschakelen van diagnostiek kun je onder **Instellingen → Privacy en hulp** kiezen voor **Deel sessie tot afsluiten**. Deze aparte optie staat standaard uit. Je deelt een vereenvoudigde weergave van ondersteunde vensters, muisbewegingen en klikken. Je audio en transcripties blijven privé. Je kunt het delen op elk moment stoppen. Opnames worden maximaal 30 dagen bewaard. De beheerder moet sessies delen ook toestaan.
