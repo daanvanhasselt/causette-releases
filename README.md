@@ -23,9 +23,11 @@ Druk opnieuw op je sneltoets om de tekst in het oorspronkelijke veld in te voege
 
 In iTerm2 mag de cursor tijdens het dicteren verschuiven door nieuwe uitvoer. Blijf in hetzelfde paneel als je Herdr gebruikt. macOS kan meerdere panelen als één tekstgebied zien. In WhatsApp gebruikt Causette bij voorkeur de plakfunctie van de app.
 
-In Claude Desktop kan het bij de eerste keer openen even duren voordat het tekstveld beschikbaar is. Klik in het berichtveld en wacht ongeveer twee seconden voordat je begint te dicteren. Verschijnt de melding toch, klik dan opnieuw in het veld en kies **Voeg in**.
+In ChatGPT Desktop en Claude Desktop kan het bij de eerste keer openen even duren voordat het tekstveld beschikbaar is. Klik in het berichtveld en wacht ongeveer twee seconden voordat je begint te dicteren. Verschijnt de melding toch, klik dan opnieuw in het veld en kies **Voeg in**.
 
-Kan Causette je dictaat niet invoegen? In de melding kies je **Kopieer** voor de volledige tekst, of je klikt eerst in het gewenste tekstveld en kiest **Voeg in**. Met het kruisje sluit je de melding zonder iets te kopiëren of in te voegen. Doe je niets, dan verdwijnt de melding na 15 seconden. Zolang de muisaanwijzer erop staat, blijft ze zichtbaar.
+Als invoegen en plakken niet beschikbaar zijn, kan Causette een tekst van één regel voor je typen. Laat de cursor in hetzelfde veld staan. Wissel je tijdens het typen van veld, dan stopt Causette en kun je met de melding verdergaan waar je was gebleven.
+
+Kan Causette je dictaat niet invoegen? In de melding kies je **Kopieer** voor de tekst die nog niet is verstuurd, of je klikt eerst in het gewenste tekstveld en kiest **Voeg in**. Met het kruisje sluit je de melding zonder iets te kopiëren of in te voegen. Doe je niets, dan verdwijnt de melding na 15 seconden. Zolang de muisaanwijzer erop staat, blijft ze zichtbaar.
 
 ## Transcripts terugvinden
 
