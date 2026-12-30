@@ -20,6 +20,6 @@ Search, filter or delete saved transcripts. You can turn off local storage.
 
 Open General settings to review and export your OpenAI costs.
 
-Choose whether to share diagnostics, send feedback or request live support.
+Send feedback or request live support. You decide whether to share the controls.
 
 Check version history in About, manage updates in Settings and open these tutorials offline from Help.

@@ -4,6 +4,6 @@ Open feedback and briefly describe the issue. For example, transcription stopped
 
 If support needs a report, click Review Diagnostic Report. Check the events, send the report and give support the code within ten minutes.
 
-Request a support code. It lasts five minutes. Share it only with support. The agent can see new technical events once you approve the session.
+Request a support code. It lasts five minutes. Share it only with support. Choose Diagnostics only for technical events. Choose Diagnostics and live interface to show your controls, pointer and clicks as well. Keep Settings open while you work. Recordings and transcripts stay private.
 
 Click Stop or close Settings to end the session. Turn off diagnostics to stop sharing and clear unsent events.

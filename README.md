@@ -65,7 +65,7 @@ Causette registreert starten, technische fouten en herstel lokaal in het macOS-s
 
 - **Geef feedback** verstuurt je categorie en tekst zonder schermafbeelding of sessiecode. Laat persoonsgegevens en sleutels weg.
 - **Bekijk diagnostisch rapport** toont de macOS-versie, de build en recente technische meldingen. Pas na **Verstuur rapport** krijg je een code die je binnen tien minuten aan de helpdesk kunt geven.
-- **Vraag hulpcode aan** geeft een code voor vijf minuten. Na je aparte toestemming ziet de helpdesk nieuwe technische meldingen gedurende maximaal een uur. Kies **Stop** of sluit Instellingen om dit te beëindigen.
+- **Vraag hulpcode aan** geeft een code voor vijf minuten. Kies per sessie voor alleen diagnostiek of laat de helpdesk maximaal een uur meekijken met de bediening, muis en klikken. Je opnamen en transcripties blijven privé. Kies **Stop** of sluit Instellingen om dit te beëindigen.
 
 Zonder verbinding wacht de verzending van metingen en feedback. Zet delen uit om de live hulp te stoppen en de lokale wachtrij te wissen. Al ontvangen gegevens blijven bij Coulisse. Wil je het delen daarna weer aanzetten, sluit Causette dan af en open de app opnieuw.
 
