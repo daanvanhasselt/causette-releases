@@ -14,73 +14,101 @@ entries to copy its full text.
 Paste it with Command V.
 
 4
-00:00:09.419 --> 00:00:12.249
-Choose All Transcripts for older entries.
+00:00:09.419 --> 00:00:13.249
+A brief confirmation tells you
+the transcript is ready to paste.
 
 5
-00:00:12.299 --> 00:00:13.809
-The newest appear first.
+00:00:13.325 --> 00:00:15.195
+Choose All Transcripts.
 
 6
-00:00:14.139 --> 00:00:17.729
-Select a row on the left to read
-the full text on the right.
+00:00:15.325 --> 00:00:20.675
+Use Transcripts for dictations and files,
+or Meetings for recorded conversations.
 
 7
-00:00:17.818 --> 00:00:21.018
+00:00:20.758 --> 00:00:23.828
 Press Command F and
 search for color samples.
 
 8
-00:00:21.018 --> 00:00:22.528
+00:00:23.878 --> 00:00:25.708
 The first match lights up.
 
 9
-00:00:22.858 --> 00:00:27.488
-Filter by dictation, meeting or
-audio file next to the search field.
+00:00:25.798 --> 00:00:30.428
+On the Transcripts tab, the button beside
+the search field filters by source.
 
 10
-00:00:27.576 --> 00:00:29.566
-Click Copy for the full text.
+00:00:30.515 --> 00:00:31.945
+Choose Meetings.
 
 11
-00:00:29.896 --> 00:00:32.686
+00:00:32.035 --> 00:00:35.235
+Select a name to read just
+that speaker’s words.
+
+12
+00:00:35.235 --> 00:00:38.345
+Select All speakers to see
+the whole conversation.
+
+13
+00:00:38.418 --> 00:00:42.978
+For a meeting with saved audio, click
+a timestamp to listen from that point.
+
+14
+00:00:42.978 --> 00:00:44.818
+The text follows playback.
+
+15
+00:00:44.818 --> 00:00:46.808
+Use the slider to jump ahead.
+
+16
+00:00:46.895 --> 00:00:48.885
+Click Copy for the full text.
+
+17
+00:00:49.215 --> 00:00:52.005
 Use the arrow beside it
 to save a text file.
 
-12
-00:00:32.762 --> 00:00:35.072
+18
+00:00:52.081 --> 00:00:54.391
 Double click a row to edit a copy.
 
-13
-00:00:35.162 --> 00:00:37.392
+19
+00:00:54.481 --> 00:00:56.711
 Replace the speaker names, for example.
 
-14
-00:00:37.482 --> 00:00:39.632
+20
+00:00:56.801 --> 00:00:58.951
 The original stays in your library.
 
-15
-00:00:39.724 --> 00:00:42.434
+21
+00:00:59.043 --> 00:01:01.753
 Click the trash can and confirm deletion.
 
-16
-00:00:42.524 --> 00:00:46.914
+22
+00:01:01.843 --> 00:01:06.233
 Press Command Z to bring the transcript
 back while the library is still open.
 
-17
-00:00:47.000 --> 00:00:51.070
-By default, Causette saves text
-on this Mac without audio.
+23
+00:01:06.319 --> 00:01:10.869
+Turn off Save transcripts on this Mac
+to keep new entries out of the library.
 
-18
-00:00:51.160 --> 00:00:54.590
-Turn this option off to keep
-new entries out of the library.
-
-19
-00:00:54.760 --> 00:00:56.990
+24
+00:01:11.119 --> 00:01:13.269
 Existing entries stay in place.
+
+25
+00:01:13.439 --> 00:01:16.629
+Delete saved meeting audio
+separately in Finder.
 

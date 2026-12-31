@@ -1,30 +1,31 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:02.540
-Set the language of your recording.
+00:00:00.550 --> 00:00:03.820
+Click the waveform,
+choose Transcribe Audio File
 
 2
-00:00:02.870 --> 00:00:07.260
-Click the waveform in the menu bar
-and choose Transcribe Audio File.
+00:00:03.910 --> 00:00:06.700
+and check the spoken
+language in the file picker.
 
 3
-00:00:07.356 --> 00:00:12.466
+00:00:06.781 --> 00:00:11.891
 Select the recording, choose whether to
 identify speakers and click Transcribe.
 
 4
-00:00:12.556 --> 00:00:15.186
+00:00:11.981 --> 00:00:14.611
 Check the draft and correct any mistakes.
 
 5
-00:00:15.258 --> 00:00:18.698
+00:00:14.684 --> 00:00:18.124
 Click Save to create a
 text file, or Copy to
 
 6
-00:00:18.698 --> 00:00:21.088
+00:00:18.124 --> 00:00:20.514
 put the entire transcript
 on your clipboard.
 

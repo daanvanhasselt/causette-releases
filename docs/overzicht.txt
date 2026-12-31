@@ -8,11 +8,11 @@ Press Option Space to dictate. Fix words as you speak.
 
 Scroll back to read. Press again to insert, or Escape to cancel.
 
-Lost the original field? Copy your dictation or insert it elsewhere.
+If pasting is unavailable, Causette can type for you. Keep the same field selected.
 
 Transcribe audio files or record meetings with permission.
 
-Identify speakers, edit their names and save a copy.
+Filter by speaker, play saved audio and retry a Dutch transcript if it looks English.
 
 Click a recent transcript to copy the full text.
 

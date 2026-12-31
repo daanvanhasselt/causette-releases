@@ -1,7 +1,13 @@
-Ask everyone for permission before recording. Enable speaker identification, then choose Record Meeting from the menu.
+Ask everyone for permission. Choose Record Meeting, check the spoken language and select Identify speakers.
 
-Allow microphone and system audio access. Use headphones to avoid echoes. Click the white square when the meeting ends.
+By default, the audio stays on this Mac until you delete it. Clear this checkbox before recording if you only want a temporary file.
 
-Causette sends the audio to OpenAI when you stop. Replace speaker letters with names. Check each section of a long meeting because the labels can change.
+Allow microphone and system audio access. Speak and check the microphone meter. The other meter can stay quiet for an in-person meeting. Watch for silence warnings.
 
-Click Save and choose a destination. To read the original again, open Transcripts and choose All Transcripts.
+Click the white square when everyone has finished. Only then does Causette send the audio to OpenAI for transcription.
+
+A clear introduction can replace a speaker label with a name. Check the names and timestamps in each part of a long meeting.
+
+If you selected Dutch and the text looks English, look for Retry in Dutch. With usable timestamps, you can resend the original speaker turns for an extra charge. The first transcript stays open.
+
+Click Save to export the text. If transcription fails, choose Show Meeting Recordings in the menu bar and open the saved audio with Transcribe Audio File.

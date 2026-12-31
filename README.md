@@ -17,7 +17,7 @@ Causette volgt standaard de primaire taal en de weergave van je Mac. Bij een and
 
 Met het live model zie je de tekst tijdens het spreken. Het venster groeit mee tot tien regels. Scrol omhoog om terug te lezen en weer helemaal omlaag om je stem te volgen. Klik onder **Transcripts** op een van de drie meest recente teksten om het hele transcript naar het klembord te kopiëren.
 
-Met het live model kun je tijdens het dicteren meteen typen in het zwevende venster. De cursor volgt de nieuwe tekst zolang hij achteraan staat. Selecteer met **⇧←** een letter of met **⌥⇧←** een woord en typ de correctie. Je kunt ook klikken of met **Backspace** wissen. Nieuwe spraak komt achteraan, ook als je midden in de tekst bezig bent. Met **⌘Z** en **⇧⌘Z** kun je je correcties ongedaan maken en opnieuw uitvoeren.
+Met het live model kun je tijdens het dicteren meteen typen in het zwevende venster. Tijdens het bewerken krijgt Causette de toetsenbordfocus. Klik je in een andere app, dan kun je weer in het dictaat klikken om verder te corrigeren. De cursor volgt de nieuwe tekst zolang hij achteraan staat. Selecteer met **⇧←** een letter of met **⌥⇧←** een woord en typ de correctie. Je kunt ook klikken of met **Backspace** wissen. Nieuwe spraak komt achteraan, ook als je midden in de tekst bezig bent. Met **⌘Z** en **⇧⌘Z** kun je je correcties ongedaan maken en opnieuw uitvoeren.
 
 Druk opnieuw op je sneltoets om de tekst in het oorspronkelijke veld in te voegen. Causette geeft je correcties voorrang bij het verwerken van de definitieve transcriptie. De bibliotheek bewaart dezelfde tekst als je het bewaren hebt ingeschakeld.
 
@@ -33,9 +33,13 @@ Kan Causette je dictaat niet invoegen? In de melding kies je **Kopieer** voor de
 
 [Bekijk les 4 over de bibliotheek](https://daanvanhasselt.github.io/causette-releases/#les-04)
 
-Kies **Transcripts → Alle transcripts…** in het menubalkmenu om door je dictaten, vergaderingen en uitgeschreven bestanden te bladeren. Zoek met **⌘F** in de volledige tekst of filter op bron. Kopieer het hele transcript met **⇧⌘C** of bewaar een tekstbestand met **⌘S**. Dubbelklik op een transcript om een kopie te bewerken. Via de prullenmand verwijder je het geselecteerde transcript na bevestiging.
+Onder **Transcripts** staan de eerste woorden van maximaal drie recente transcripts. Klik op een van die regels om de volledige tekst naar het klembord te kopiëren. Een korte melding bevestigt dat de tekst is gekopieerd. Kies **Alle transcripts…** om de bibliotheek te openen. Onder **Transcripties** staan dictaten en audiobestanden. Onder **Vergaderingen** staan de opgenomen gesprekken. Elk tabblad onthoudt de zoekterm en de selectie zolang het venster open is. Zoek met **⌘F** in de volledige tekst, filter op bron en blader met de pijltjestoetsen. Met **⇧⌘C** kopieer je het hele transcript en met **⌘S** bewaar je een tekstbestand. Dubbelklik op een transcript om een kopie te bewerken. Via de prullenmand verwijder je na bevestiging het geselecteerde transcript.
 
-Causette bewaart standaard de oorspronkelijke tekst, datum en bron op je Mac tot je het transcript verwijdert. Met **⌘Z** herstel je een verwijderd transcript zolang het bibliotheekvenster open is. De bibliotheek bevat geen audio. Via **Instellingen… → Bewaar transcripts op deze Mac** kun je het bewaren van nieuwe teksten uitschakelen. Bestaande transcripts blijven bewaard.
+Causette bewaart standaard de definitieve tekst, bron en datum van dictaten, vergaderingen en uitgeschreven bestanden op deze Mac, zonder aantal- of tijdslimiet. De database in `~/Library/Application Support/Causette/` bevat alleen de verwijzing naar eventueel apart bewaarde vergaderaudio. Met **⌘Z** herstel je een verwijderd transcript zolang het bibliotheekvenster open is. Bewerkingen in een resultaatvenster veranderen het origineel in de bibliotheek niet.
+
+Klik bij een vergadering met sprekerlabels op een naam om alleen de bijdragen van die spreker te lezen. Bij nieuwe vergaderingen met bewaarde audio kun je de opname afspelen en via een tijdcode naar een spreekbeurt springen. De tekst volgt de opname. Het sprekerfilter verandert alleen de weergave. Bij kopiëren en exporteren blijft het volledige transcript behouden.
+
+Zet **Instellingen… → Bewaar transcripts op deze Mac** uit om nieuwe teksten buiten de bibliotheek te houden. Het laatste resultaat blijft dan alleen in het geheugen beschikbaar tot het volgende transcript of het afsluiten van Causette. Bestaande transcripts blijven in de bibliotheek.
 
 ## OpenAI-gebruik en kosten
 
@@ -81,12 +85,22 @@ Kies **Schrijf audiobestand uit** of **Neem vergadering op** in het menu. Je kun
 
 Vraag vooraf toestemming aan de deelnemers. Causette neemt je microfoon en het geluid van je Mac op, ook uit andere apps. Geef hiervoor toegang bij **Scherm- en systeemaudio-opname**. Causette bewaart geen schermbeelden. Gebruik liefst een koptelefoon tegen echo.
 
+Controleer **Gesproken taal** vóór het starten of bij het openen van een bestand. Deze keuze geldt voor die ene opname en staat los van de interfacetaal. De twee meters tonen geluid dat van de microfoon en de Mac naar schijf is geschreven. Een stille systeemmeter is normaal bij een gesprek in dezelfde ruimte. Na vier seconden zonder audiogegevens of acht seconden zonder hoorbaar geluid verschijnt een waarschuwing. Causette mengt de sporen en stuurt ze pas na **Stop** naar OpenAI.
+
+**Bewaar audio op deze Mac tot ik die verwijder** staat bij de eerste vergadering aan. Causette onthoudt de keuze zodra je de opname start. Via **Toon vergaderopnames** in de menubalk vind je de WAV-bestanden per datum in `~/Library/Application Support/Causette/Meeting Audio/`. Je kunt ze opnieuw openen met **Schrijf audiobestand uit…**. Na een onderbreking kunnen er twee aparte WAV-bestanden staan. De app werkt hun kopregels tijdens de opname ongeveer elke seconde bij. Verwijder bewaarde opnames zelf in Finder. Het wissen of uitschakelen van de transcriptgeschiedenis verwijdert geen audio.
+
+Zonder deze optie gebruikt Causette een tijdelijke map. Bewaar dan de audio via het resultaat- of herstelvenster voordat je dit sluit. Bij een crash kunnen tijdelijke bestanden achterblijven. Opnieuw proberen stuurt audio opnieuw en kan extra kosten geven.
+
+Bij een duidelijke introductie zoals ‘Ik ben Vera’ kan Causette de naam lokaal boven alle bijdragen van die spreker in hetzelfde deel zetten. Bij twijfel of dubbele namen blijven de letters staan.
+
+Als je Nederlands hebt gekozen en een deel Engels lijkt, verschijnt een waarschuwing. Bij bruikbare sprekerstijden kun je **Opnieuw in het Nederlands…** kiezen. Pas na bevestiging stuurt Causette de oorspronkelijke audio per spreekbeurt van het betreffende deel naar `gpt-transcribe`. Dit kost extra. De sprekerindeling en tijden blijven behouden. Het resultaat opent naast de eerdere versie. De taalcontrole is een schatting en kan korte of meertalige passages missen.
+
 ## Privacy en updates
 
-- Voor transcriptie gaat audio naar OpenAI. Dat gebeurt tijdens het dicteren, bij het uitschrijven van een bestand en na het stoppen van een vergadering. Opnames worden tijdelijk op schijf verwerkt.
+- Voor transcriptie gaat audio naar OpenAI. Dat gebeurt tijdens het dicteren, bij het uitschrijven van een bestand en na het stoppen van een vergadering. Vergaderaudio blijft standaard lokaal bewaard tot je die zelf verwijdert. Je kunt dit vóór het opnemen uitzetten.
 - In sommige editors gebruikt Causette het klembord om tekst in te voegen. Beveiligde velden worden overgeslagen.
 - In de instellingen kun je automatische updatecontroles uitschakelen. Je kiest zelf wanneer je een update installeert.
 
 ## Sessie delen
 
-Na het inschakelen van diagnostiek kun je onder **Instellingen → Privacy en hulp** kiezen voor **Deel sessie tot afsluiten**. Deze aparte optie staat standaard uit. Je deelt een vereenvoudigde weergave van ondersteunde vensters, muisbewegingen en klikken. Je audio en transcripties blijven privé. Je kunt het delen op elk moment stoppen. Opnames worden maximaal 30 dagen bewaard. De beheerder moet sessies delen ook toestaan.
+Na het inschakelen van diagnostiek kun je onder **Instellingen → Privacy en hulp** kiezen voor **Deel sessie tot afsluiten**. Deze aparte optie staat standaard uit. Je deelt een vereenvoudigde weergave van ondersteunde vensters, muisbewegingen en klikken. Je audio en transcripties blijven privé. Je kunt het delen op elk moment stoppen. Opnames van gedeelde hulpsessies worden maximaal 30 dagen bewaard. De beheerder moet sessies delen ook toestaan.

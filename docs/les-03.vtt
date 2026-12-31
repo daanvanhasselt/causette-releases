@@ -1,48 +1,91 @@
 WEBVTT
 
 1
-00:00:00.550 --> 00:00:03.500
-Ask everyone for permission
-before recording.
+00:00:00.550 --> 00:00:02.700
+Ask everyone for permission.
 
 2
-00:00:03.590 --> 00:00:08.380
-Enable speaker identification,
-then choose Record Meeting from the menu.
+00:00:02.790 --> 00:00:08.380
+Choose Record Meeting, check the spoken
+language and select Identify speakers.
 
 3
-00:00:08.531 --> 00:00:11.481
-Allow microphone and system audio access.
+00:00:08.531 --> 00:00:12.441
+By default, the audio stays on
+this Mac until you delete it.
 
 4
-00:00:11.571 --> 00:00:13.881
-Use headphones to avoid echoes.
+00:00:12.531 --> 00:00:16.761
+Clear this checkbox before recording
+if you only want a temporary file.
 
 5
-00:00:13.971 --> 00:00:16.601
-Click the white square
-when the meeting ends.
+00:00:16.852 --> 00:00:19.562
+Allow microphone and system audio access.
 
 6
-00:00:16.695 --> 00:00:19.965
-Causette sends the audio
-to OpenAI when you stop.
+00:00:19.892 --> 00:00:21.962
+Speak and check the microphone meter.
 
 7
-00:00:20.055 --> 00:00:22.365
-Replace speaker letters with names.
+00:00:22.212 --> 00:00:25.162
+The other meter can stay quiet
+for an in-person meeting.
 
 8
-00:00:22.455 --> 00:00:26.205
-Check each section of a long meeting
-because the labels can change.
+00:00:25.252 --> 00:00:27.162
+Watch for silence warnings.
 
 9
-00:00:26.374 --> 00:00:28.684
-Click Save and choose a destination.
+00:00:27.236 --> 00:00:30.116
+Click the white square when
+everyone has finished.
 
 10
-00:00:29.014 --> 00:00:33.804
-To read the original again, open
-Transcripts and choose All Transcripts.
+00:00:30.116 --> 00:00:34.266
+Only then does Causette send the
+audio to OpenAI for transcription.
+
+11
+00:00:34.433 --> 00:00:38.303
+A clear introduction can replace
+a speaker label with a name.
+
+12
+00:00:38.433 --> 00:00:42.183
+Check the names and timestamps
+in each part of a long meeting.
+
+13
+00:00:42.258 --> 00:00:47.648
+If you selected Dutch and the text
+looks English, look for Retry in Dutch.
+
+14
+00:00:47.778 --> 00:00:50.328
+With usable timestamps,
+you can resend the
+
+15
+00:00:50.418 --> 00:00:52.968
+original speaker turns
+for an extra charge.
+
+16
+00:00:53.058 --> 00:00:55.128
+The first transcript stays open.
+
+17
+00:00:55.202 --> 00:00:57.672
+Click Save to export the text.
+
+18
+00:00:57.762 --> 00:01:01.442
+If transcription fails, choose
+Show Meeting Recordings in the
+
+19
+00:01:01.442 --> 00:01:05.832
+menu bar and open the saved audio
+with Transcribe Audio File.
 

@@ -36,58 +36,62 @@ Press again to insert,
 or Escape to cancel.
 
 9
-00:00:25,330 --> 00:00:27,000
-Lost the original field?
+00:00:25,330 --> 00:00:28,930
+If pasting is unavailable,
+Causette can type for you.
 
 10
-00:00:27,090 --> 00:00:30,040
-Copy your dictation or
-insert it elsewhere.
+00:00:28,930 --> 00:00:30,920
+Keep the same field selected.
 
 11
-00:00:30,125 --> 00:00:34,275
+00:00:31,013 --> 00:00:35,163
 Transcribe audio files or record
 meetings with permission.
 
 12
-00:00:34,370 --> 00:00:38,360
-Identify speakers,
-edit their names and save a copy.
+00:00:35,258 --> 00:00:38,778
+Filter by speaker,
+play saved audio and retry
 
 13
-00:00:38,433 --> 00:00:41,623
+00:00:38,778 --> 00:00:41,088
+a Dutch transcript if it looks English.
+
+14
+00:00:41,176 --> 00:00:44,366
 Click a recent transcript
 to copy the full text.
 
-14
-00:00:41,712 --> 00:00:45,142
+15
+00:00:44,455 --> 00:00:47,885
 Search, filter or delete
 saved transcripts.
 
-15
-00:00:45,232 --> 00:00:47,302
+16
+00:00:47,975 --> 00:00:50,045
 You can turn off local storage.
 
-16
-00:00:47,394 --> 00:00:51,944
+17
+00:00:50,137 --> 00:00:54,687
 Open General settings to review
 and export your OpenAI costs.
 
-17
-00:00:52,032 --> 00:00:54,822
+18
+00:00:54,774 --> 00:00:57,564
 Send feedback or request live support.
 
-18
-00:00:54,912 --> 00:00:57,222
+19
+00:00:57,654 --> 00:00:59,964
 You decide whether to share the controls.
 
-19
-00:00:57,296 --> 00:01:00,416
+20
+00:01:00,039 --> 00:01:03,159
 Check version history in
 About, manage updates in
 
-20
-00:01:00,416 --> 00:01:04,246
+21
+00:01:03,159 --> 00:01:06,989
 Settings and open these
 tutorials offline from Help.
 

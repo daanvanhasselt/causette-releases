@@ -1,8 +1,14 @@
 Click the waveform and open Transcripts. Click any of the three recent entries to copy its full text. Paste it with Command V.
 
-Choose All Transcripts for older entries. The newest appear first. Select a row on the left to read the full text on the right.
+A brief confirmation tells you the transcript is ready to paste.
 
-Press Command F and search for color samples. The first match lights up. Filter by dictation, meeting or audio file next to the search field.
+Choose All Transcripts. Use Transcripts for dictations and files, or Meetings for recorded conversations.
+
+Press Command F and search for color samples. The first match lights up. On the Transcripts tab, the button beside the search field filters by source.
+
+Choose Meetings. Select a name to read just that speaker’s words. Select All speakers to see the whole conversation.
+
+For a meeting with saved audio, click a timestamp to listen from that point. The text follows playback. Use the slider to jump ahead.
 
 Click Copy for the full text. Use the arrow beside it to save a text file.
 
@@ -10,4 +16,4 @@ Double click a row to edit a copy. Replace the speaker names, for example. The o
 
 Click the trash can and confirm deletion. Press Command Z to bring the transcript back while the library is still open.
 
-By default, Causette saves text on this Mac without audio. Turn this option off to keep new entries out of the library. Existing entries stay in place.
+Turn off Save transcripts on this Mac to keep new entries out of the library. Existing entries stay in place. Delete saved meeting audio separately in Finder.
